@@ -1,0 +1,2501 @@
+﻿id_poliza,segmento,canal_pago,prima_mensual_clp,ejecutivo_cartera
+POL-100000,Individual Vida,Transferencia / Webpay,52000,Canal Corporativo
+POL-100001,Pyme Colectivo,Transferencia / Webpay,52000,Canal Corporativo
+POL-100002,APV / Previsional,PAC Bancario,185000,Equipo Retención A
+POL-100003,Salud Complementario,Descuento por Planilla,52000,Cartera Digital
+POL-100004,Individual Vida,Débito Automático (PAT),185000,Cartera Digital
+POL-100005,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-100006,Individual Vida,Transferencia / Webpay,115000,Cartera Digital
+POL-100007,APV / Previsional,Débito Automático (PAT),115000,Equipo Retención A
+POL-100008,Salud Complementario,Transferencia / Webpay,35000,Equipo Retención A
+POL-100009,APV / Previsional,Transferencia / Webpay,52000,Equipo Retención A
+POL-100010,Individual Vida,Débito Automático (PAT),35000,Equipo Retención A
+POL-100011,Pyme Colectivo,Transferencia / Webpay,115000,Cartera Digital
+POL-100012,APV / Previsional,Débito Automático (PAT),78000,Canal Corporativo
+POL-100013,Individual Vida,PAC Bancario,78000,Equipo Retención B
+POL-100014,Individual Vida,PAC Bancario,35000,Equipo Retención A
+POL-100015,Individual Vida,Descuento por Planilla,35000,Canal Corporativo
+POL-100016,Individual Vida,Débito Automático (PAT),35000,Equipo Retención A
+POL-100017,Salud Complementario,PAC Bancario,52000,Cartera Digital
+POL-100018,Salud Complementario,PAC Bancario,78000,Cartera Digital
+POL-100019,Individual Vida,Transferencia / Webpay,185000,Canal Corporativo
+POL-100020,Salud Complementario,PAC Bancario,78000,Canal Corporativo
+POL-100021,Individual Vida,Débito Automático (PAT),52000,Canal Corporativo
+POL-100022,Individual Vida,Débito Automático (PAT),290000,Cartera Digital
+POL-100023,Individual Vida,Débito Automático (PAT),115000,Cartera Digital
+POL-100024,Salud Complementario,Transferencia / Webpay,185000,Equipo Retención B
+POL-100025,APV / Previsional,Débito Automático (PAT),78000,Canal Corporativo
+POL-100026,Individual Vida,Débito Automático (PAT),52000,Equipo Retención B
+POL-100027,Salud Complementario,Descuento por Planilla,35000,Equipo Retención A
+POL-100028,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención B
+POL-100029,Individual Vida,Descuento por Planilla,35000,Equipo Retención A
+POL-100030,Salud Complementario,PAC Bancario,52000,Equipo Retención A
+POL-100031,Individual Vida,Transferencia / Webpay,78000,Equipo Retención B
+POL-100032,Individual Vida,Débito Automático (PAT),78000,Canal Corporativo
+POL-100033,Pyme Colectivo,Débito Automático (PAT),78000,Equipo Retención A
+POL-100034,Pyme Colectivo,Transferencia / Webpay,35000,Canal Corporativo
+POL-100035,APV / Previsional,Transferencia / Webpay,52000,Cartera Digital
+POL-100036,Individual Vida,Transferencia / Webpay,78000,Equipo Retención A
+POL-100037,Individual Vida,Débito Automático (PAT),290000,Cartera Digital
+POL-100038,Salud Complementario,Transferencia / Webpay,115000,Equipo Retención B
+POL-100039,Salud Complementario,Transferencia / Webpay,185000,Canal Corporativo
+POL-100040,Individual Vida,PAC Bancario,115000,Equipo Retención B
+POL-100041,Salud Complementario,Transferencia / Webpay,78000,Equipo Retención A
+POL-100042,Individual Vida,Transferencia / Webpay,35000,Cartera Digital
+POL-100043,Pyme Colectivo,PAC Bancario,78000,Equipo Retención A
+POL-100044,Individual Vida,Débito Automático (PAT),78000,Equipo Retención B
+POL-100045,Salud Complementario,PAC Bancario,78000,Canal Corporativo
+POL-100046,Individual Vida,Débito Automático (PAT),52000,Canal Corporativo
+POL-100047,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención A
+POL-100048,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención A
+POL-100049,Individual Vida,Débito Automático (PAT),78000,Cartera Digital
+POL-100050,Pyme Colectivo,Débito Automático (PAT),35000,Equipo Retención B
+POL-100051,APV / Previsional,Débito Automático (PAT),115000,Equipo Retención A
+POL-100052,Pyme Colectivo,Transferencia / Webpay,35000,Cartera Digital
+POL-100053,APV / Previsional,Descuento por Planilla,35000,Equipo Retención A
+POL-100054,Salud Complementario,Débito Automático (PAT),52000,Canal Corporativo
+POL-100055,Pyme Colectivo,Descuento por Planilla,78000,Cartera Digital
+POL-100056,Individual Vida,PAC Bancario,52000,Cartera Digital
+POL-100057,Individual Vida,Débito Automático (PAT),52000,Equipo Retención A
+POL-100058,Individual Vida,Débito Automático (PAT),78000,Equipo Retención B
+POL-100059,Individual Vida,PAC Bancario,52000,Canal Corporativo
+POL-100060,Individual Vida,Transferencia / Webpay,185000,Equipo Retención B
+POL-100061,Individual Vida,Transferencia / Webpay,185000,Cartera Digital
+POL-100062,APV / Previsional,Débito Automático (PAT),78000,Equipo Retención B
+POL-100063,Individual Vida,Débito Automático (PAT),52000,Cartera Digital
+POL-100064,Individual Vida,Débito Automático (PAT),115000,Equipo Retención B
+POL-100065,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención A
+POL-100066,Individual Vida,Débito Automático (PAT),52000,Equipo Retención B
+POL-100067,APV / Previsional,Débito Automático (PAT),52000,Cartera Digital
+POL-100068,Individual Vida,Transferencia / Webpay,185000,Canal Corporativo
+POL-100069,Pyme Colectivo,Descuento por Planilla,35000,Canal Corporativo
+POL-100070,APV / Previsional,Débito Automático (PAT),78000,Canal Corporativo
+POL-100071,Individual Vida,Descuento por Planilla,115000,Cartera Digital
+POL-100072,Individual Vida,Débito Automático (PAT),52000,Equipo Retención B
+POL-100073,APV / Previsional,PAC Bancario,35000,Canal Corporativo
+POL-100074,APV / Previsional,Débito Automático (PAT),290000,Canal Corporativo
+POL-100075,APV / Previsional,PAC Bancario,78000,Canal Corporativo
+POL-100076,APV / Previsional,Descuento por Planilla,78000,Equipo Retención A
+POL-100077,Individual Vida,PAC Bancario,35000,Cartera Digital
+POL-100078,Individual Vida,Débito Automático (PAT),52000,Cartera Digital
+POL-100079,Individual Vida,PAC Bancario,52000,Cartera Digital
+POL-100080,APV / Previsional,Débito Automático (PAT),35000,Cartera Digital
+POL-100081,Salud Complementario,Transferencia / Webpay,35000,Cartera Digital
+POL-100082,Individual Vida,PAC Bancario,115000,Equipo Retención A
+POL-100083,Individual Vida,Débito Automático (PAT),35000,Equipo Retención B
+POL-100084,Individual Vida,PAC Bancario,35000,Equipo Retención A
+POL-100085,Individual Vida,PAC Bancario,78000,Canal Corporativo
+POL-100086,APV / Previsional,Débito Automático (PAT),115000,Equipo Retención A
+POL-100087,Salud Complementario,PAC Bancario,35000,Cartera Digital
+POL-100088,APV / Previsional,Débito Automático (PAT),78000,Equipo Retención A
+POL-100089,Salud Complementario,Transferencia / Webpay,35000,Cartera Digital
+POL-100090,Individual Vida,Transferencia / Webpay,35000,Equipo Retención A
+POL-100091,APV / Previsional,Transferencia / Webpay,35000,Cartera Digital
+POL-100092,APV / Previsional,PAC Bancario,115000,Canal Corporativo
+POL-100093,Salud Complementario,PAC Bancario,35000,Cartera Digital
+POL-100094,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención A
+POL-100095,Salud Complementario,Transferencia / Webpay,52000,Canal Corporativo
+POL-100096,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención A
+POL-100097,Salud Complementario,PAC Bancario,52000,Canal Corporativo
+POL-100098,Individual Vida,Débito Automático (PAT),52000,Equipo Retención B
+POL-100099,Individual Vida,Débito Automático (PAT),35000,Equipo Retención B
+POL-100100,Individual Vida,PAC Bancario,52000,Equipo Retención B
+POL-100101,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención A
+POL-100102,Individual Vida,Transferencia / Webpay,78000,Equipo Retención A
+POL-100103,Salud Complementario,Débito Automático (PAT),52000,Canal Corporativo
+POL-100104,Pyme Colectivo,Débito Automático (PAT),52000,Canal Corporativo
+POL-100105,Individual Vida,PAC Bancario,35000,Canal Corporativo
+POL-100106,Salud Complementario,Débito Automático (PAT),52000,Canal Corporativo
+POL-100107,APV / Previsional,Débito Automático (PAT),35000,Cartera Digital
+POL-100108,Individual Vida,Transferencia / Webpay,115000,Equipo Retención B
+POL-100109,Individual Vida,Débito Automático (PAT),290000,Cartera Digital
+POL-100110,Individual Vida,Transferencia / Webpay,290000,Cartera Digital
+POL-100111,Individual Vida,Débito Automático (PAT),185000,Cartera Digital
+POL-100112,Pyme Colectivo,Débito Automático (PAT),78000,Cartera Digital
+POL-100113,APV / Previsional,Transferencia / Webpay,115000,Equipo Retención B
+POL-100114,Salud Complementario,Débito Automático (PAT),52000,Cartera Digital
+POL-100115,APV / Previsional,Débito Automático (PAT),78000,Canal Corporativo
+POL-100116,APV / Previsional,Débito Automático (PAT),52000,Equipo Retención A
+POL-100117,Individual Vida,Débito Automático (PAT),52000,Canal Corporativo
+POL-100118,APV / Previsional,Transferencia / Webpay,115000,Equipo Retención A
+POL-100119,Salud Complementario,Débito Automático (PAT),52000,Canal Corporativo
+POL-100120,APV / Previsional,Transferencia / Webpay,52000,Canal Corporativo
+POL-100121,APV / Previsional,Transferencia / Webpay,185000,Equipo Retención A
+POL-100122,Individual Vida,Débito Automático (PAT),35000,Equipo Retención B
+POL-100123,Individual Vida,Descuento por Planilla,52000,Cartera Digital
+POL-100124,Individual Vida,Débito Automático (PAT),185000,Canal Corporativo
+POL-100125,Salud Complementario,Descuento por Planilla,78000,Equipo Retención B
+POL-100126,APV / Previsional,Débito Automático (PAT),78000,Cartera Digital
+POL-100127,APV / Previsional,PAC Bancario,35000,Equipo Retención B
+POL-100128,Individual Vida,PAC Bancario,52000,Equipo Retención B
+POL-100129,Salud Complementario,Débito Automático (PAT),185000,Cartera Digital
+POL-100130,Salud Complementario,PAC Bancario,78000,Canal Corporativo
+POL-100131,Individual Vida,Transferencia / Webpay,78000,Equipo Retención B
+POL-100132,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-100133,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-100134,Pyme Colectivo,Transferencia / Webpay,290000,Canal Corporativo
+POL-100135,Individual Vida,PAC Bancario,52000,Cartera Digital
+POL-100136,Salud Complementario,Descuento por Planilla,78000,Equipo Retención A
+POL-100137,APV / Previsional,Transferencia / Webpay,35000,Canal Corporativo
+POL-100138,Individual Vida,Descuento por Planilla,78000,Equipo Retención A
+POL-100139,Pyme Colectivo,Transferencia / Webpay,185000,Equipo Retención A
+POL-100140,Pyme Colectivo,Débito Automático (PAT),78000,Equipo Retención B
+POL-100141,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-100142,Salud Complementario,Transferencia / Webpay,78000,Canal Corporativo
+POL-100143,Individual Vida,PAC Bancario,115000,Canal Corporativo
+POL-100144,Individual Vida,Débito Automático (PAT),52000,Equipo Retención A
+POL-100145,Individual Vida,Débito Automático (PAT),185000,Cartera Digital
+POL-100146,Salud Complementario,Descuento por Planilla,78000,Equipo Retención A
+POL-100147,Salud Complementario,PAC Bancario,185000,Canal Corporativo
+POL-100148,Individual Vida,Débito Automático (PAT),78000,Canal Corporativo
+POL-100149,Individual Vida,PAC Bancario,35000,Canal Corporativo
+POL-100150,Pyme Colectivo,Débito Automático (PAT),52000,Equipo Retención A
+POL-100151,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-100152,Individual Vida,Débito Automático (PAT),185000,Equipo Retención B
+POL-100153,Salud Complementario,Débito Automático (PAT),115000,Canal Corporativo
+POL-100154,Pyme Colectivo,Transferencia / Webpay,78000,Cartera Digital
+POL-100155,Individual Vida,Débito Automático (PAT),52000,Equipo Retención B
+POL-100156,Salud Complementario,Transferencia / Webpay,35000,Canal Corporativo
+POL-100157,APV / Previsional,Transferencia / Webpay,115000,Equipo Retención B
+POL-100158,Individual Vida,Débito Automático (PAT),52000,Canal Corporativo
+POL-100159,APV / Previsional,PAC Bancario,35000,Cartera Digital
+POL-100160,Individual Vida,PAC Bancario,78000,Canal Corporativo
+POL-100161,Salud Complementario,Transferencia / Webpay,35000,Equipo Retención B
+POL-100162,Salud Complementario,Débito Automático (PAT),52000,Cartera Digital
+POL-100163,Salud Complementario,PAC Bancario,52000,Equipo Retención A
+POL-100164,Individual Vida,PAC Bancario,35000,Cartera Digital
+POL-100165,APV / Previsional,Débito Automático (PAT),290000,Cartera Digital
+POL-100166,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-100167,Individual Vida,PAC Bancario,35000,Equipo Retención B
+POL-100168,Individual Vida,Transferencia / Webpay,35000,Cartera Digital
+POL-100169,Salud Complementario,Débito Automático (PAT),115000,Canal Corporativo
+POL-100170,Salud Complementario,PAC Bancario,52000,Cartera Digital
+POL-100171,Individual Vida,Débito Automático (PAT),78000,Cartera Digital
+POL-100172,Salud Complementario,Transferencia / Webpay,35000,Canal Corporativo
+POL-100173,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-100174,Salud Complementario,Transferencia / Webpay,52000,Equipo Retención A
+POL-100175,Individual Vida,Débito Automático (PAT),115000,Cartera Digital
+POL-100176,Salud Complementario,Débito Automático (PAT),185000,Equipo Retención B
+POL-100177,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-100178,Pyme Colectivo,Débito Automático (PAT),78000,Cartera Digital
+POL-100179,Individual Vida,PAC Bancario,185000,Canal Corporativo
+POL-100180,Individual Vida,Débito Automático (PAT),52000,Equipo Retención A
+POL-100181,Individual Vida,Transferencia / Webpay,115000,Cartera Digital
+POL-100182,Pyme Colectivo,Débito Automático (PAT),35000,Equipo Retención B
+POL-100183,APV / Previsional,Débito Automático (PAT),185000,Cartera Digital
+POL-100184,Individual Vida,Débito Automático (PAT),115000,Equipo Retención B
+POL-100185,Salud Complementario,Débito Automático (PAT),185000,Canal Corporativo
+POL-100186,APV / Previsional,Débito Automático (PAT),78000,Equipo Retención A
+POL-100187,Salud Complementario,Débito Automático (PAT),52000,Cartera Digital
+POL-100188,Salud Complementario,PAC Bancario,185000,Equipo Retención A
+POL-100189,Individual Vida,Débito Automático (PAT),52000,Cartera Digital
+POL-100190,Individual Vida,PAC Bancario,52000,Equipo Retención B
+POL-100191,APV / Previsional,PAC Bancario,115000,Equipo Retención A
+POL-100192,Pyme Colectivo,Débito Automático (PAT),115000,Cartera Digital
+POL-100193,Salud Complementario,PAC Bancario,185000,Canal Corporativo
+POL-100194,Individual Vida,Descuento por Planilla,35000,Equipo Retención B
+POL-100195,Individual Vida,PAC Bancario,115000,Equipo Retención A
+POL-100196,APV / Previsional,PAC Bancario,115000,Cartera Digital
+POL-100197,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención A
+POL-100198,APV / Previsional,Transferencia / Webpay,52000,Cartera Digital
+POL-100199,APV / Previsional,Transferencia / Webpay,52000,Equipo Retención B
+POL-100200,Salud Complementario,PAC Bancario,52000,Canal Corporativo
+POL-100201,Individual Vida,Descuento por Planilla,290000,Equipo Retención B
+POL-100202,Individual Vida,Débito Automático (PAT),78000,Equipo Retención A
+POL-100203,APV / Previsional,Débito Automático (PAT),115000,Equipo Retención A
+POL-100204,Salud Complementario,Transferencia / Webpay,290000,Cartera Digital
+POL-100205,Individual Vida,Transferencia / Webpay,52000,Equipo Retención B
+POL-100206,Individual Vida,Débito Automático (PAT),115000,Cartera Digital
+POL-100207,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-100208,Individual Vida,Débito Automático (PAT),185000,Equipo Retención A
+POL-100209,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-100210,Salud Complementario,Transferencia / Webpay,185000,Cartera Digital
+POL-100211,Salud Complementario,PAC Bancario,35000,Equipo Retención B
+POL-100212,Salud Complementario,Débito Automático (PAT),52000,Canal Corporativo
+POL-100213,Individual Vida,Débito Automático (PAT),115000,Equipo Retención B
+POL-100214,APV / Previsional,Débito Automático (PAT),52000,Canal Corporativo
+POL-100215,Individual Vida,Débito Automático (PAT),78000,Equipo Retención B
+POL-100216,Individual Vida,PAC Bancario,52000,Equipo Retención A
+POL-100217,APV / Previsional,Descuento por Planilla,115000,Cartera Digital
+POL-100218,Salud Complementario,Transferencia / Webpay,35000,Equipo Retención B
+POL-100219,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención A
+POL-100220,Salud Complementario,Transferencia / Webpay,52000,Equipo Retención B
+POL-100221,Salud Complementario,Transferencia / Webpay,52000,Cartera Digital
+POL-100222,Individual Vida,Transferencia / Webpay,35000,Equipo Retención B
+POL-100223,Individual Vida,PAC Bancario,52000,Canal Corporativo
+POL-100224,Individual Vida,Débito Automático (PAT),52000,Cartera Digital
+POL-100225,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-100226,Pyme Colectivo,Débito Automático (PAT),78000,Equipo Retención A
+POL-100227,Individual Vida,Débito Automático (PAT),185000,Equipo Retención A
+POL-100228,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención B
+POL-100229,Salud Complementario,PAC Bancario,78000,Canal Corporativo
+POL-100230,APV / Previsional,Transferencia / Webpay,78000,Canal Corporativo
+POL-100231,Salud Complementario,PAC Bancario,52000,Cartera Digital
+POL-100232,Salud Complementario,Débito Automático (PAT),115000,Canal Corporativo
+POL-100233,Salud Complementario,Descuento por Planilla,52000,Canal Corporativo
+POL-100234,Individual Vida,Descuento por Planilla,78000,Cartera Digital
+POL-100235,APV / Previsional,Transferencia / Webpay,35000,Cartera Digital
+POL-100236,Individual Vida,Descuento por Planilla,78000,Canal Corporativo
+POL-100237,Individual Vida,PAC Bancario,78000,Equipo Retención B
+POL-100238,Salud Complementario,Descuento por Planilla,35000,Cartera Digital
+POL-100239,Individual Vida,Débito Automático (PAT),52000,Cartera Digital
+POL-100240,Pyme Colectivo,Débito Automático (PAT),290000,Canal Corporativo
+POL-100241,Pyme Colectivo,Débito Automático (PAT),52000,Canal Corporativo
+POL-100242,Pyme Colectivo,Débito Automático (PAT),78000,Cartera Digital
+POL-100243,Individual Vida,Débito Automático (PAT),185000,Canal Corporativo
+POL-100244,Individual Vida,PAC Bancario,115000,Cartera Digital
+POL-100245,Pyme Colectivo,Transferencia / Webpay,78000,Equipo Retención B
+POL-100246,Salud Complementario,PAC Bancario,115000,Equipo Retención B
+POL-100247,Pyme Colectivo,Débito Automático (PAT),185000,Cartera Digital
+POL-100248,Pyme Colectivo,Transferencia / Webpay,52000,Cartera Digital
+POL-100249,APV / Previsional,PAC Bancario,52000,Equipo Retención A
+POL-100250,Individual Vida,Débito Automático (PAT),52000,Equipo Retención A
+POL-100251,Individual Vida,PAC Bancario,290000,Canal Corporativo
+POL-100252,APV / Previsional,Débito Automático (PAT),78000,Canal Corporativo
+POL-100253,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-100254,Individual Vida,Descuento por Planilla,185000,Cartera Digital
+POL-100255,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención A
+POL-100256,Pyme Colectivo,PAC Bancario,35000,Equipo Retención A
+POL-100257,Salud Complementario,Transferencia / Webpay,78000,Cartera Digital
+POL-100258,Salud Complementario,Transferencia / Webpay,52000,Equipo Retención B
+POL-100259,Individual Vida,Débito Automático (PAT),185000,Equipo Retención B
+POL-100260,Salud Complementario,Débito Automático (PAT),35000,Canal Corporativo
+POL-100261,Pyme Colectivo,Débito Automático (PAT),115000,Cartera Digital
+POL-100262,Individual Vida,PAC Bancario,78000,Cartera Digital
+POL-100263,Salud Complementario,Débito Automático (PAT),35000,Canal Corporativo
+POL-100264,APV / Previsional,Débito Automático (PAT),290000,Equipo Retención A
+POL-100265,APV / Previsional,Descuento por Planilla,78000,Equipo Retención A
+POL-100266,Salud Complementario,PAC Bancario,52000,Equipo Retención B
+POL-100267,APV / Previsional,Débito Automático (PAT),52000,Cartera Digital
+POL-100268,Individual Vida,PAC Bancario,185000,Equipo Retención A
+POL-100269,Individual Vida,PAC Bancario,52000,Equipo Retención B
+POL-100270,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención B
+POL-100271,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención B
+POL-100272,APV / Previsional,Transferencia / Webpay,52000,Equipo Retención A
+POL-100273,Pyme Colectivo,PAC Bancario,115000,Equipo Retención A
+POL-100274,Salud Complementario,PAC Bancario,52000,Cartera Digital
+POL-100275,Salud Complementario,Débito Automático (PAT),35000,Cartera Digital
+POL-100276,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención B
+POL-100277,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-100278,APV / Previsional,Débito Automático (PAT),185000,Equipo Retención A
+POL-100279,APV / Previsional,Débito Automático (PAT),52000,Equipo Retención A
+POL-100280,APV / Previsional,Débito Automático (PAT),290000,Cartera Digital
+POL-100281,Individual Vida,Transferencia / Webpay,52000,Cartera Digital
+POL-100282,Individual Vida,Descuento por Planilla,35000,Canal Corporativo
+POL-100283,Individual Vida,Transferencia / Webpay,185000,Cartera Digital
+POL-100284,Salud Complementario,Transferencia / Webpay,52000,Equipo Retención A
+POL-100285,Individual Vida,Débito Automático (PAT),115000,Equipo Retención B
+POL-100286,Salud Complementario,Descuento por Planilla,290000,Canal Corporativo
+POL-100287,Salud Complementario,Débito Automático (PAT),35000,Cartera Digital
+POL-100288,Individual Vida,Descuento por Planilla,35000,Cartera Digital
+POL-100289,Salud Complementario,Descuento por Planilla,115000,Equipo Retención A
+POL-100290,Individual Vida,Transferencia / Webpay,52000,Canal Corporativo
+POL-100291,Individual Vida,Descuento por Planilla,35000,Cartera Digital
+POL-100292,APV / Previsional,PAC Bancario,35000,Equipo Retención B
+POL-100293,Individual Vida,Débito Automático (PAT),35000,Equipo Retención A
+POL-100294,Individual Vida,Débito Automático (PAT),115000,Canal Corporativo
+POL-100295,Salud Complementario,PAC Bancario,35000,Cartera Digital
+POL-100296,APV / Previsional,Débito Automático (PAT),52000,Cartera Digital
+POL-100297,Individual Vida,PAC Bancario,78000,Canal Corporativo
+POL-100298,Salud Complementario,Descuento por Planilla,52000,Equipo Retención A
+POL-100299,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-100300,Individual Vida,Transferencia / Webpay,115000,Canal Corporativo
+POL-100301,Salud Complementario,Descuento por Planilla,35000,Equipo Retención A
+POL-100302,Salud Complementario,Descuento por Planilla,115000,Cartera Digital
+POL-100303,Salud Complementario,Descuento por Planilla,185000,Equipo Retención B
+POL-100304,APV / Previsional,PAC Bancario,52000,Equipo Retención A
+POL-100305,Pyme Colectivo,Descuento por Planilla,78000,Equipo Retención B
+POL-100306,Salud Complementario,Transferencia / Webpay,52000,Cartera Digital
+POL-100307,Individual Vida,Débito Automático (PAT),52000,Canal Corporativo
+POL-100308,APV / Previsional,PAC Bancario,185000,Equipo Retención B
+POL-100309,Individual Vida,Transferencia / Webpay,185000,Cartera Digital
+POL-100310,Salud Complementario,Débito Automático (PAT),52000,Cartera Digital
+POL-100311,Individual Vida,PAC Bancario,78000,Canal Corporativo
+POL-100312,Individual Vida,PAC Bancario,185000,Canal Corporativo
+POL-100313,Pyme Colectivo,Débito Automático (PAT),290000,Cartera Digital
+POL-100314,APV / Previsional,PAC Bancario,78000,Cartera Digital
+POL-100315,Salud Complementario,Transferencia / Webpay,52000,Equipo Retención B
+POL-100316,Salud Complementario,PAC Bancario,52000,Cartera Digital
+POL-100317,Individual Vida,Débito Automático (PAT),290000,Cartera Digital
+POL-100318,Individual Vida,Débito Automático (PAT),35000,Equipo Retención B
+POL-100319,Individual Vida,Débito Automático (PAT),78000,Equipo Retención A
+POL-100320,Salud Complementario,Descuento por Planilla,52000,Equipo Retención B
+POL-100321,APV / Previsional,Débito Automático (PAT),52000,Equipo Retención B
+POL-100322,Salud Complementario,PAC Bancario,52000,Canal Corporativo
+POL-100323,Individual Vida,Débito Automático (PAT),290000,Equipo Retención B
+POL-100324,Pyme Colectivo,Débito Automático (PAT),35000,Cartera Digital
+POL-100325,APV / Previsional,Transferencia / Webpay,78000,Cartera Digital
+POL-100326,Salud Complementario,Transferencia / Webpay,35000,Cartera Digital
+POL-100327,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención A
+POL-100328,Salud Complementario,Débito Automático (PAT),52000,Cartera Digital
+POL-100329,Individual Vida,Débito Automático (PAT),78000,Equipo Retención A
+POL-100330,Individual Vida,PAC Bancario,52000,Cartera Digital
+POL-100331,APV / Previsional,PAC Bancario,52000,Equipo Retención B
+POL-100332,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-100333,Individual Vida,Débito Automático (PAT),52000,Cartera Digital
+POL-100334,Individual Vida,Débito Automático (PAT),290000,Equipo Retención A
+POL-100335,Individual Vida,Descuento por Planilla,185000,Equipo Retención A
+POL-100336,APV / Previsional,Descuento por Planilla,52000,Canal Corporativo
+POL-100337,APV / Previsional,Débito Automático (PAT),78000,Cartera Digital
+POL-100338,Salud Complementario,Transferencia / Webpay,185000,Equipo Retención B
+POL-100339,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-100340,Salud Complementario,Débito Automático (PAT),115000,Cartera Digital
+POL-100341,Salud Complementario,Transferencia / Webpay,185000,Canal Corporativo
+POL-100342,Individual Vida,Descuento por Planilla,35000,Cartera Digital
+POL-100343,Salud Complementario,Descuento por Planilla,35000,Equipo Retención B
+POL-100344,Individual Vida,PAC Bancario,290000,Equipo Retención A
+POL-100345,Salud Complementario,Débito Automático (PAT),78000,Canal Corporativo
+POL-100346,Salud Complementario,Transferencia / Webpay,35000,Equipo Retención B
+POL-100347,Individual Vida,Débito Automático (PAT),52000,Equipo Retención A
+POL-100348,Individual Vida,PAC Bancario,52000,Canal Corporativo
+POL-100349,Salud Complementario,Débito Automático (PAT),78000,Canal Corporativo
+POL-100350,Salud Complementario,PAC Bancario,115000,Equipo Retención A
+POL-100351,APV / Previsional,Débito Automático (PAT),290000,Equipo Retención A
+POL-100352,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-100353,Individual Vida,Descuento por Planilla,78000,Cartera Digital
+POL-100354,Individual Vida,Débito Automático (PAT),78000,Cartera Digital
+POL-100355,Salud Complementario,PAC Bancario,52000,Cartera Digital
+POL-100356,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-100357,Salud Complementario,Débito Automático (PAT),290000,Cartera Digital
+POL-100358,Pyme Colectivo,Débito Automático (PAT),185000,Equipo Retención B
+POL-100359,Salud Complementario,Débito Automático (PAT),52000,Canal Corporativo
+POL-100360,Individual Vida,Transferencia / Webpay,78000,Equipo Retención B
+POL-100361,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención B
+POL-100362,Salud Complementario,Descuento por Planilla,78000,Equipo Retención B
+POL-100363,Salud Complementario,PAC Bancario,78000,Canal Corporativo
+POL-100364,Pyme Colectivo,Débito Automático (PAT),78000,Equipo Retención B
+POL-100365,Individual Vida,PAC Bancario,290000,Equipo Retención B
+POL-100366,Pyme Colectivo,PAC Bancario,78000,Canal Corporativo
+POL-100367,Pyme Colectivo,Transferencia / Webpay,52000,Equipo Retención B
+POL-100368,Individual Vida,Débito Automático (PAT),115000,Cartera Digital
+POL-100369,Individual Vida,Débito Automático (PAT),35000,Equipo Retención A
+POL-100370,Individual Vida,Transferencia / Webpay,52000,Equipo Retención B
+POL-100371,Individual Vida,Descuento por Planilla,52000,Equipo Retención A
+POL-100372,Individual Vida,Transferencia / Webpay,52000,Equipo Retención B
+POL-100373,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención B
+POL-100374,Individual Vida,Transferencia / Webpay,52000,Cartera Digital
+POL-100375,Individual Vida,PAC Bancario,115000,Canal Corporativo
+POL-100376,APV / Previsional,PAC Bancario,78000,Equipo Retención A
+POL-100377,Individual Vida,Débito Automático (PAT),52000,Canal Corporativo
+POL-100378,APV / Previsional,PAC Bancario,115000,Cartera Digital
+POL-100379,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-100380,Individual Vida,Débito Automático (PAT),35000,Equipo Retención A
+POL-100381,Salud Complementario,Transferencia / Webpay,78000,Canal Corporativo
+POL-100382,Salud Complementario,Débito Automático (PAT),52000,Cartera Digital
+POL-100383,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención B
+POL-100384,APV / Previsional,Débito Automático (PAT),78000,Equipo Retención B
+POL-100385,APV / Previsional,Descuento por Planilla,78000,Equipo Retención B
+POL-100386,Individual Vida,PAC Bancario,52000,Canal Corporativo
+POL-100387,Individual Vida,Débito Automático (PAT),290000,Equipo Retención B
+POL-100388,APV / Previsional,Transferencia / Webpay,78000,Equipo Retención B
+POL-100389,APV / Previsional,Transferencia / Webpay,185000,Cartera Digital
+POL-100390,Pyme Colectivo,Débito Automático (PAT),35000,Cartera Digital
+POL-100391,Salud Complementario,PAC Bancario,78000,Equipo Retención B
+POL-100392,Individual Vida,Transferencia / Webpay,185000,Equipo Retención B
+POL-100393,APV / Previsional,PAC Bancario,78000,Cartera Digital
+POL-100394,Individual Vida,Débito Automático (PAT),115000,Equipo Retención A
+POL-100395,Pyme Colectivo,Transferencia / Webpay,52000,Canal Corporativo
+POL-100396,APV / Previsional,PAC Bancario,35000,Canal Corporativo
+POL-100397,Salud Complementario,Débito Automático (PAT),52000,Cartera Digital
+POL-100398,APV / Previsional,Débito Automático (PAT),52000,Canal Corporativo
+POL-100399,APV / Previsional,Débito Automático (PAT),185000,Cartera Digital
+POL-100400,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-100401,Pyme Colectivo,Transferencia / Webpay,290000,Cartera Digital
+POL-100402,Salud Complementario,Débito Automático (PAT),290000,Cartera Digital
+POL-100403,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención A
+POL-100404,Individual Vida,PAC Bancario,52000,Equipo Retención B
+POL-100405,APV / Previsional,Débito Automático (PAT),185000,Equipo Retención B
+POL-100406,Individual Vida,Descuento por Planilla,290000,Equipo Retención A
+POL-100407,Individual Vida,Débito Automático (PAT),52000,Canal Corporativo
+POL-100408,Pyme Colectivo,Débito Automático (PAT),52000,Canal Corporativo
+POL-100409,Individual Vida,Débito Automático (PAT),78000,Equipo Retención B
+POL-100410,Individual Vida,Débito Automático (PAT),78000,Canal Corporativo
+POL-100411,Pyme Colectivo,Débito Automático (PAT),52000,Equipo Retención B
+POL-100412,Pyme Colectivo,Transferencia / Webpay,115000,Equipo Retención B
+POL-100413,Salud Complementario,Descuento por Planilla,35000,Equipo Retención A
+POL-100414,Salud Complementario,Débito Automático (PAT),35000,Canal Corporativo
+POL-100415,Salud Complementario,PAC Bancario,52000,Equipo Retención A
+POL-100416,Individual Vida,Transferencia / Webpay,52000,Equipo Retención B
+POL-100417,Individual Vida,Transferencia / Webpay,52000,Equipo Retención B
+POL-100418,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-100419,APV / Previsional,Débito Automático (PAT),52000,Cartera Digital
+POL-100420,APV / Previsional,Débito Automático (PAT),35000,Cartera Digital
+POL-100421,APV / Previsional,Transferencia / Webpay,52000,Cartera Digital
+POL-100422,Individual Vida,Transferencia / Webpay,290000,Equipo Retención A
+POL-100423,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-100424,Individual Vida,Débito Automático (PAT),52000,Canal Corporativo
+POL-100425,Salud Complementario,Descuento por Planilla,78000,Equipo Retención A
+POL-100426,Salud Complementario,Transferencia / Webpay,290000,Equipo Retención A
+POL-100427,APV / Previsional,Descuento por Planilla,35000,Equipo Retención A
+POL-100428,Individual Vida,Transferencia / Webpay,78000,Canal Corporativo
+POL-100429,Individual Vida,Débito Automático (PAT),115000,Equipo Retención B
+POL-100430,Individual Vida,PAC Bancario,78000,Cartera Digital
+POL-100431,APV / Previsional,PAC Bancario,35000,Equipo Retención B
+POL-100432,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención B
+POL-100433,Individual Vida,PAC Bancario,35000,Equipo Retención A
+POL-100434,Individual Vida,Transferencia / Webpay,78000,Equipo Retención A
+POL-100435,APV / Previsional,Débito Automático (PAT),115000,Equipo Retención A
+POL-100436,Individual Vida,Transferencia / Webpay,35000,Cartera Digital
+POL-100437,APV / Previsional,PAC Bancario,115000,Cartera Digital
+POL-100438,APV / Previsional,Descuento por Planilla,35000,Cartera Digital
+POL-100439,Individual Vida,Débito Automático (PAT),115000,Equipo Retención B
+POL-100440,Individual Vida,Débito Automático (PAT),52000,Equipo Retención A
+POL-100441,Pyme Colectivo,PAC Bancario,35000,Canal Corporativo
+POL-100442,Individual Vida,Débito Automático (PAT),35000,Equipo Retención B
+POL-100443,Individual Vida,Transferencia / Webpay,290000,Cartera Digital
+POL-100444,APV / Previsional,Transferencia / Webpay,35000,Canal Corporativo
+POL-100445,Pyme Colectivo,Débito Automático (PAT),35000,Canal Corporativo
+POL-100446,Pyme Colectivo,PAC Bancario,52000,Equipo Retención A
+POL-100447,APV / Previsional,PAC Bancario,78000,Canal Corporativo
+POL-100448,Individual Vida,Débito Automático (PAT),78000,Cartera Digital
+POL-100449,Individual Vida,Descuento por Planilla,35000,Equipo Retención A
+POL-100450,APV / Previsional,Transferencia / Webpay,52000,Canal Corporativo
+POL-100451,Salud Complementario,PAC Bancario,35000,Equipo Retención A
+POL-100452,Salud Complementario,Transferencia / Webpay,35000,Canal Corporativo
+POL-100453,Pyme Colectivo,PAC Bancario,52000,Equipo Retención B
+POL-100454,Individual Vida,Descuento por Planilla,115000,Equipo Retención B
+POL-100455,Salud Complementario,PAC Bancario,35000,Cartera Digital
+POL-100456,Individual Vida,Transferencia / Webpay,52000,Equipo Retención B
+POL-100457,Salud Complementario,Transferencia / Webpay,52000,Equipo Retención B
+POL-100458,Individual Vida,Débito Automático (PAT),290000,Equipo Retención B
+POL-100459,Individual Vida,Transferencia / Webpay,290000,Canal Corporativo
+POL-100460,Individual Vida,Débito Automático (PAT),115000,Canal Corporativo
+POL-100461,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención A
+POL-100462,APV / Previsional,Débito Automático (PAT),35000,Canal Corporativo
+POL-100463,Salud Complementario,Descuento por Planilla,52000,Equipo Retención B
+POL-100464,Pyme Colectivo,Transferencia / Webpay,52000,Canal Corporativo
+POL-100465,Individual Vida,Transferencia / Webpay,78000,Cartera Digital
+POL-100466,Individual Vida,Transferencia / Webpay,115000,Equipo Retención A
+POL-100467,APV / Previsional,PAC Bancario,185000,Equipo Retención A
+POL-100468,Individual Vida,Descuento por Planilla,115000,Canal Corporativo
+POL-100469,Pyme Colectivo,PAC Bancario,52000,Equipo Retención B
+POL-100470,Individual Vida,Débito Automático (PAT),78000,Equipo Retención A
+POL-100471,Pyme Colectivo,Débito Automático (PAT),52000,Cartera Digital
+POL-100472,Individual Vida,Transferencia / Webpay,35000,Cartera Digital
+POL-100473,APV / Previsional,Transferencia / Webpay,115000,Equipo Retención A
+POL-100474,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención B
+POL-100475,Pyme Colectivo,Débito Automático (PAT),52000,Equipo Retención B
+POL-100476,Individual Vida,Transferencia / Webpay,52000,Canal Corporativo
+POL-100477,Salud Complementario,Débito Automático (PAT),78000,Canal Corporativo
+POL-100478,Pyme Colectivo,Transferencia / Webpay,115000,Equipo Retención A
+POL-100479,Salud Complementario,Descuento por Planilla,52000,Canal Corporativo
+POL-100480,Salud Complementario,Débito Automático (PAT),115000,Canal Corporativo
+POL-100481,Salud Complementario,Débito Automático (PAT),52000,Canal Corporativo
+POL-100482,Salud Complementario,Transferencia / Webpay,52000,Cartera Digital
+POL-100483,Salud Complementario,Transferencia / Webpay,115000,Canal Corporativo
+POL-100484,Salud Complementario,PAC Bancario,78000,Equipo Retención A
+POL-100485,Pyme Colectivo,Descuento por Planilla,290000,Equipo Retención B
+POL-100486,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-100487,Individual Vida,PAC Bancario,78000,Equipo Retención B
+POL-100488,Pyme Colectivo,Transferencia / Webpay,78000,Canal Corporativo
+POL-100489,APV / Previsional,Transferencia / Webpay,185000,Equipo Retención A
+POL-100490,Salud Complementario,Débito Automático (PAT),35000,Cartera Digital
+POL-100491,Salud Complementario,Transferencia / Webpay,115000,Equipo Retención A
+POL-100492,Individual Vida,PAC Bancario,78000,Cartera Digital
+POL-100493,Individual Vida,Débito Automático (PAT),52000,Canal Corporativo
+POL-100494,Salud Complementario,Débito Automático (PAT),52000,Canal Corporativo
+POL-100495,Individual Vida,Transferencia / Webpay,52000,Cartera Digital
+POL-100496,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención A
+POL-100497,Individual Vida,Débito Automático (PAT),185000,Equipo Retención A
+POL-100498,Pyme Colectivo,Débito Automático (PAT),78000,Cartera Digital
+POL-100499,Pyme Colectivo,Transferencia / Webpay,78000,Canal Corporativo
+POL-100500,Salud Complementario,PAC Bancario,78000,Cartera Digital
+POL-100501,Salud Complementario,Transferencia / Webpay,35000,Canal Corporativo
+POL-100502,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-100503,APV / Previsional,PAC Bancario,52000,Canal Corporativo
+POL-100504,Salud Complementario,PAC Bancario,52000,Cartera Digital
+POL-100505,Individual Vida,Transferencia / Webpay,35000,Equipo Retención B
+POL-100506,Pyme Colectivo,Descuento por Planilla,78000,Canal Corporativo
+POL-100507,APV / Previsional,Débito Automático (PAT),52000,Equipo Retención A
+POL-100508,Pyme Colectivo,PAC Bancario,52000,Cartera Digital
+POL-100509,APV / Previsional,Débito Automático (PAT),52000,Equipo Retención A
+POL-100510,Salud Complementario,PAC Bancario,35000,Cartera Digital
+POL-100511,Salud Complementario,Débito Automático (PAT),185000,Equipo Retención A
+POL-100512,Pyme Colectivo,Débito Automático (PAT),185000,Equipo Retención A
+POL-100513,APV / Previsional,Débito Automático (PAT),115000,Cartera Digital
+POL-100514,Individual Vida,PAC Bancario,35000,Cartera Digital
+POL-100515,Individual Vida,Débito Automático (PAT),115000,Equipo Retención A
+POL-100516,Individual Vida,Transferencia / Webpay,115000,Equipo Retención A
+POL-100517,APV / Previsional,Débito Automático (PAT),115000,Equipo Retención A
+POL-100518,Pyme Colectivo,Débito Automático (PAT),35000,Canal Corporativo
+POL-100519,Individual Vida,Transferencia / Webpay,78000,Canal Corporativo
+POL-100520,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención B
+POL-100521,Individual Vida,Débito Automático (PAT),78000,Canal Corporativo
+POL-100522,Pyme Colectivo,PAC Bancario,78000,Canal Corporativo
+POL-100523,APV / Previsional,Débito Automático (PAT),52000,Cartera Digital
+POL-100524,APV / Previsional,Débito Automático (PAT),78000,Equipo Retención B
+POL-100525,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención B
+POL-100526,Salud Complementario,Descuento por Planilla,78000,Canal Corporativo
+POL-100527,Individual Vida,PAC Bancario,35000,Cartera Digital
+POL-100528,Individual Vida,PAC Bancario,52000,Cartera Digital
+POL-100529,APV / Previsional,PAC Bancario,52000,Equipo Retención B
+POL-100530,APV / Previsional,Débito Automático (PAT),78000,Cartera Digital
+POL-100531,Pyme Colectivo,Débito Automático (PAT),35000,Equipo Retención A
+POL-100532,Pyme Colectivo,Transferencia / Webpay,78000,Canal Corporativo
+POL-100533,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención A
+POL-100534,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención B
+POL-100535,Pyme Colectivo,Débito Automático (PAT),35000,Equipo Retención B
+POL-100536,APV / Previsional,Débito Automático (PAT),35000,Cartera Digital
+POL-100537,Individual Vida,Descuento por Planilla,185000,Cartera Digital
+POL-100538,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención B
+POL-100539,Individual Vida,PAC Bancario,52000,Equipo Retención B
+POL-100540,Pyme Colectivo,Débito Automático (PAT),35000,Equipo Retención A
+POL-100541,Salud Complementario,Descuento por Planilla,78000,Equipo Retención A
+POL-100542,Individual Vida,Débito Automático (PAT),185000,Cartera Digital
+POL-100543,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención A
+POL-100544,Salud Complementario,Transferencia / Webpay,78000,Cartera Digital
+POL-100545,Individual Vida,Transferencia / Webpay,35000,Cartera Digital
+POL-100546,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-100547,Salud Complementario,Débito Automático (PAT),35000,Cartera Digital
+POL-100548,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención A
+POL-100549,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención B
+POL-100550,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-100551,APV / Previsional,PAC Bancario,52000,Equipo Retención A
+POL-100552,Salud Complementario,Débito Automático (PAT),185000,Equipo Retención B
+POL-100553,Salud Complementario,Débito Automático (PAT),78000,Cartera Digital
+POL-100554,APV / Previsional,PAC Bancario,115000,Equipo Retención B
+POL-100555,Salud Complementario,Descuento por Planilla,115000,Equipo Retención A
+POL-100556,Individual Vida,PAC Bancario,35000,Equipo Retención B
+POL-100557,Individual Vida,Débito Automático (PAT),115000,Cartera Digital
+POL-100558,APV / Previsional,Débito Automático (PAT),52000,Cartera Digital
+POL-100559,Salud Complementario,Descuento por Planilla,78000,Equipo Retención A
+POL-100560,APV / Previsional,Débito Automático (PAT),52000,Equipo Retención A
+POL-100561,Individual Vida,Débito Automático (PAT),290000,Equipo Retención A
+POL-100562,Individual Vida,PAC Bancario,52000,Canal Corporativo
+POL-100563,Individual Vida,PAC Bancario,52000,Canal Corporativo
+POL-100564,Individual Vida,PAC Bancario,185000,Cartera Digital
+POL-100565,Salud Complementario,Débito Automático (PAT),35000,Canal Corporativo
+POL-100566,Individual Vida,Débito Automático (PAT),78000,Canal Corporativo
+POL-100567,Salud Complementario,Descuento por Planilla,115000,Equipo Retención B
+POL-100568,Pyme Colectivo,Débito Automático (PAT),115000,Canal Corporativo
+POL-100569,Individual Vida,PAC Bancario,290000,Equipo Retención B
+POL-100570,Salud Complementario,Transferencia / Webpay,290000,Equipo Retención A
+POL-100571,APV / Previsional,PAC Bancario,35000,Equipo Retención B
+POL-100572,Individual Vida,Débito Automático (PAT),115000,Equipo Retención B
+POL-100573,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención A
+POL-100574,APV / Previsional,PAC Bancario,78000,Equipo Retención A
+POL-100575,Pyme Colectivo,Transferencia / Webpay,35000,Cartera Digital
+POL-100576,Individual Vida,Descuento por Planilla,78000,Cartera Digital
+POL-100577,Pyme Colectivo,Débito Automático (PAT),290000,Cartera Digital
+POL-100578,Salud Complementario,Débito Automático (PAT),185000,Cartera Digital
+POL-100579,Individual Vida,Descuento por Planilla,52000,Equipo Retención B
+POL-100580,Salud Complementario,Transferencia / Webpay,35000,Equipo Retención B
+POL-100581,Pyme Colectivo,Transferencia / Webpay,52000,Cartera Digital
+POL-100582,Salud Complementario,Débito Automático (PAT),115000,Canal Corporativo
+POL-100583,Individual Vida,PAC Bancario,115000,Cartera Digital
+POL-100584,Salud Complementario,Transferencia / Webpay,52000,Canal Corporativo
+POL-100585,Individual Vida,PAC Bancario,35000,Equipo Retención A
+POL-100586,Individual Vida,Débito Automático (PAT),52000,Equipo Retención B
+POL-100587,Individual Vida,Débito Automático (PAT),52000,Equipo Retención B
+POL-100588,Individual Vida,PAC Bancario,185000,Canal Corporativo
+POL-100589,Individual Vida,Débito Automático (PAT),78000,Cartera Digital
+POL-100590,Individual Vida,PAC Bancario,52000,Equipo Retención B
+POL-100591,Salud Complementario,Descuento por Planilla,78000,Canal Corporativo
+POL-100592,Individual Vida,Débito Automático (PAT),35000,Equipo Retención A
+POL-100593,Individual Vida,Transferencia / Webpay,290000,Equipo Retención A
+POL-100594,APV / Previsional,Débito Automático (PAT),52000,Equipo Retención B
+POL-100595,Salud Complementario,PAC Bancario,52000,Cartera Digital
+POL-100596,Salud Complementario,Descuento por Planilla,52000,Canal Corporativo
+POL-100597,Individual Vida,Débito Automático (PAT),78000,Equipo Retención B
+POL-100598,Individual Vida,Débito Automático (PAT),78000,Equipo Retención A
+POL-100599,Individual Vida,Débito Automático (PAT),115000,Cartera Digital
+POL-100600,Individual Vida,Débito Automático (PAT),52000,Canal Corporativo
+POL-100601,Individual Vida,Transferencia / Webpay,52000,Equipo Retención B
+POL-100602,Individual Vida,Descuento por Planilla,35000,Canal Corporativo
+POL-100603,Individual Vida,Débito Automático (PAT),78000,Cartera Digital
+POL-100604,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-100605,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención A
+POL-100606,Individual Vida,Transferencia / Webpay,185000,Cartera Digital
+POL-100607,Individual Vida,Débito Automático (PAT),185000,Equipo Retención B
+POL-100608,Salud Complementario,PAC Bancario,52000,Canal Corporativo
+POL-100609,Salud Complementario,PAC Bancario,52000,Cartera Digital
+POL-100610,Individual Vida,PAC Bancario,35000,Cartera Digital
+POL-100611,APV / Previsional,Débito Automático (PAT),78000,Equipo Retención B
+POL-100612,Salud Complementario,Transferencia / Webpay,115000,Canal Corporativo
+POL-100613,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-100614,APV / Previsional,Débito Automático (PAT),52000,Equipo Retención A
+POL-100615,Pyme Colectivo,Transferencia / Webpay,115000,Equipo Retención A
+POL-100616,Individual Vida,Transferencia / Webpay,185000,Canal Corporativo
+POL-100617,Individual Vida,Débito Automático (PAT),35000,Equipo Retención B
+POL-100618,APV / Previsional,Débito Automático (PAT),78000,Equipo Retención B
+POL-100619,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención A
+POL-100620,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-100621,Individual Vida,Débito Automático (PAT),185000,Equipo Retención B
+POL-100622,Individual Vida,Débito Automático (PAT),115000,Cartera Digital
+POL-100623,Salud Complementario,PAC Bancario,115000,Equipo Retención B
+POL-100624,Salud Complementario,Transferencia / Webpay,35000,Canal Corporativo
+POL-100625,Individual Vida,PAC Bancario,115000,Equipo Retención A
+POL-100626,Salud Complementario,PAC Bancario,52000,Cartera Digital
+POL-100627,APV / Previsional,Débito Automático (PAT),52000,Cartera Digital
+POL-100628,Individual Vida,Descuento por Planilla,78000,Canal Corporativo
+POL-100629,Individual Vida,Transferencia / Webpay,35000,Equipo Retención B
+POL-100630,APV / Previsional,Transferencia / Webpay,115000,Cartera Digital
+POL-100631,APV / Previsional,Transferencia / Webpay,78000,Equipo Retención B
+POL-100632,Salud Complementario,Descuento por Planilla,35000,Canal Corporativo
+POL-100633,Salud Complementario,PAC Bancario,35000,Equipo Retención A
+POL-100634,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-100635,Salud Complementario,PAC Bancario,35000,Equipo Retención B
+POL-100636,Salud Complementario,Transferencia / Webpay,78000,Cartera Digital
+POL-100637,Individual Vida,Transferencia / Webpay,115000,Equipo Retención B
+POL-100638,Individual Vida,PAC Bancario,35000,Equipo Retención B
+POL-100639,Individual Vida,Débito Automático (PAT),35000,Equipo Retención B
+POL-100640,Individual Vida,Débito Automático (PAT),78000,Canal Corporativo
+POL-100641,Individual Vida,Descuento por Planilla,115000,Equipo Retención A
+POL-100642,Individual Vida,PAC Bancario,52000,Cartera Digital
+POL-100643,Individual Vida,PAC Bancario,52000,Equipo Retención A
+POL-100644,Individual Vida,Débito Automático (PAT),78000,Equipo Retención B
+POL-100645,APV / Previsional,Débito Automático (PAT),52000,Equipo Retención B
+POL-100646,Salud Complementario,Transferencia / Webpay,35000,Equipo Retención A
+POL-100647,Salud Complementario,PAC Bancario,115000,Equipo Retención A
+POL-100648,APV / Previsional,Transferencia / Webpay,78000,Cartera Digital
+POL-100649,Salud Complementario,PAC Bancario,78000,Equipo Retención B
+POL-100650,Individual Vida,PAC Bancario,115000,Equipo Retención A
+POL-100651,Salud Complementario,Débito Automático (PAT),78000,Canal Corporativo
+POL-100652,Salud Complementario,Transferencia / Webpay,35000,Equipo Retención B
+POL-100653,APV / Previsional,Débito Automático (PAT),52000,Equipo Retención B
+POL-100654,Salud Complementario,Débito Automático (PAT),35000,Cartera Digital
+POL-100655,Individual Vida,PAC Bancario,35000,Canal Corporativo
+POL-100656,Individual Vida,Descuento por Planilla,78000,Cartera Digital
+POL-100657,Individual Vida,Débito Automático (PAT),185000,Canal Corporativo
+POL-100658,Salud Complementario,Transferencia / Webpay,290000,Cartera Digital
+POL-100659,Salud Complementario,Débito Automático (PAT),78000,Canal Corporativo
+POL-100660,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-100661,Pyme Colectivo,Débito Automático (PAT),35000,Canal Corporativo
+POL-100662,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención A
+POL-100663,Individual Vida,PAC Bancario,78000,Equipo Retención B
+POL-100664,Individual Vida,Débito Automático (PAT),78000,Canal Corporativo
+POL-100665,Individual Vida,PAC Bancario,115000,Equipo Retención A
+POL-100666,Individual Vida,Descuento por Planilla,115000,Equipo Retención A
+POL-100667,Individual Vida,Débito Automático (PAT),115000,Cartera Digital
+POL-100668,Individual Vida,Transferencia / Webpay,35000,Equipo Retención B
+POL-100669,Individual Vida,Débito Automático (PAT),115000,Equipo Retención B
+POL-100670,Individual Vida,PAC Bancario,185000,Cartera Digital
+POL-100671,APV / Previsional,Débito Automático (PAT),52000,Equipo Retención B
+POL-100672,Individual Vida,Débito Automático (PAT),78000,Cartera Digital
+POL-100673,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención A
+POL-100674,Salud Complementario,Débito Automático (PAT),290000,Equipo Retención A
+POL-100675,Pyme Colectivo,Débito Automático (PAT),35000,Canal Corporativo
+POL-100676,Individual Vida,PAC Bancario,78000,Cartera Digital
+POL-100677,Individual Vida,Transferencia / Webpay,35000,Equipo Retención A
+POL-100678,Pyme Colectivo,Transferencia / Webpay,115000,Equipo Retención A
+POL-100679,APV / Previsional,PAC Bancario,35000,Cartera Digital
+POL-100680,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención A
+POL-100681,Individual Vida,Débito Automático (PAT),52000,Equipo Retención B
+POL-100682,Individual Vida,Débito Automático (PAT),185000,Equipo Retención A
+POL-100683,Salud Complementario,Débito Automático (PAT),35000,Cartera Digital
+POL-100684,Pyme Colectivo,PAC Bancario,35000,Equipo Retención B
+POL-100685,Salud Complementario,PAC Bancario,115000,Equipo Retención B
+POL-100686,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención A
+POL-100687,Individual Vida,Débito Automático (PAT),185000,Canal Corporativo
+POL-100688,APV / Previsional,Transferencia / Webpay,35000,Equipo Retención B
+POL-100689,Individual Vida,Transferencia / Webpay,78000,Cartera Digital
+POL-100690,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-100691,Salud Complementario,Descuento por Planilla,35000,Canal Corporativo
+POL-100692,Salud Complementario,Descuento por Planilla,78000,Equipo Retención B
+POL-100693,Individual Vida,Débito Automático (PAT),78000,Equipo Retención A
+POL-100694,Individual Vida,Débito Automático (PAT),115000,Canal Corporativo
+POL-100695,Salud Complementario,PAC Bancario,52000,Equipo Retención A
+POL-100696,Individual Vida,Descuento por Planilla,52000,Equipo Retención B
+POL-100697,Salud Complementario,Transferencia / Webpay,52000,Cartera Digital
+POL-100698,Individual Vida,Débito Automático (PAT),290000,Canal Corporativo
+POL-100699,Salud Complementario,Débito Automático (PAT),52000,Cartera Digital
+POL-100700,Salud Complementario,PAC Bancario,52000,Equipo Retención A
+POL-100701,Individual Vida,PAC Bancario,52000,Equipo Retención A
+POL-100702,Individual Vida,Débito Automático (PAT),78000,Cartera Digital
+POL-100703,Individual Vida,Transferencia / Webpay,52000,Equipo Retención B
+POL-100704,Individual Vida,PAC Bancario,185000,Equipo Retención B
+POL-100705,Pyme Colectivo,Transferencia / Webpay,52000,Canal Corporativo
+POL-100706,Individual Vida,Transferencia / Webpay,185000,Canal Corporativo
+POL-100707,APV / Previsional,Transferencia / Webpay,35000,Equipo Retención B
+POL-100708,Individual Vida,Débito Automático (PAT),78000,Equipo Retención B
+POL-100709,Salud Complementario,PAC Bancario,185000,Cartera Digital
+POL-100710,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención A
+POL-100711,Salud Complementario,PAC Bancario,290000,Equipo Retención A
+POL-100712,Salud Complementario,Débito Automático (PAT),52000,Canal Corporativo
+POL-100713,Salud Complementario,PAC Bancario,185000,Equipo Retención B
+POL-100714,Individual Vida,Débito Automático (PAT),78000,Cartera Digital
+POL-100715,Pyme Colectivo,Débito Automático (PAT),52000,Canal Corporativo
+POL-100716,APV / Previsional,Débito Automático (PAT),35000,Cartera Digital
+POL-100717,Pyme Colectivo,Débito Automático (PAT),52000,Equipo Retención B
+POL-100718,Individual Vida,Transferencia / Webpay,35000,Equipo Retención B
+POL-100719,APV / Previsional,Transferencia / Webpay,35000,Equipo Retención B
+POL-100720,Pyme Colectivo,PAC Bancario,35000,Equipo Retención A
+POL-100721,Individual Vida,Débito Automático (PAT),52000,Equipo Retención B
+POL-100722,Individual Vida,Débito Automático (PAT),115000,Canal Corporativo
+POL-100723,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención A
+POL-100724,Salud Complementario,Débito Automático (PAT),35000,Cartera Digital
+POL-100725,APV / Previsional,Transferencia / Webpay,78000,Canal Corporativo
+POL-100726,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-100727,APV / Previsional,Débito Automático (PAT),35000,Cartera Digital
+POL-100728,Individual Vida,Débito Automático (PAT),35000,Equipo Retención A
+POL-100729,Individual Vida,Débito Automático (PAT),185000,Canal Corporativo
+POL-100730,Individual Vida,PAC Bancario,115000,Canal Corporativo
+POL-100731,APV / Previsional,PAC Bancario,52000,Canal Corporativo
+POL-100732,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención A
+POL-100733,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención A
+POL-100734,Individual Vida,Débito Automático (PAT),78000,Equipo Retención A
+POL-100735,APV / Previsional,Débito Automático (PAT),78000,Canal Corporativo
+POL-100736,Individual Vida,Débito Automático (PAT),78000,Equipo Retención B
+POL-100737,APV / Previsional,Descuento por Planilla,52000,Cartera Digital
+POL-100738,Salud Complementario,PAC Bancario,35000,Equipo Retención B
+POL-100739,Individual Vida,PAC Bancario,52000,Equipo Retención A
+POL-100740,Salud Complementario,Débito Automático (PAT),185000,Canal Corporativo
+POL-100741,Individual Vida,Débito Automático (PAT),78000,Canal Corporativo
+POL-100742,APV / Previsional,PAC Bancario,115000,Equipo Retención B
+POL-100743,Salud Complementario,PAC Bancario,290000,Equipo Retención B
+POL-100744,Individual Vida,Transferencia / Webpay,35000,Cartera Digital
+POL-100745,APV / Previsional,Débito Automático (PAT),78000,Canal Corporativo
+POL-100746,Individual Vida,PAC Bancario,78000,Equipo Retención B
+POL-100747,Salud Complementario,Débito Automático (PAT),290000,Cartera Digital
+POL-100748,Pyme Colectivo,Transferencia / Webpay,290000,Equipo Retención A
+POL-100749,Salud Complementario,PAC Bancario,78000,Equipo Retención B
+POL-100750,Individual Vida,PAC Bancario,35000,Equipo Retención A
+POL-100751,Pyme Colectivo,Débito Automático (PAT),115000,Cartera Digital
+POL-100752,Salud Complementario,PAC Bancario,35000,Equipo Retención A
+POL-100753,Individual Vida,Débito Automático (PAT),115000,Canal Corporativo
+POL-100754,Individual Vida,Débito Automático (PAT),185000,Canal Corporativo
+POL-100755,APV / Previsional,Débito Automático (PAT),52000,Equipo Retención A
+POL-100756,Salud Complementario,PAC Bancario,78000,Canal Corporativo
+POL-100757,Salud Complementario,Débito Automático (PAT),52000,Cartera Digital
+POL-100758,APV / Previsional,Débito Automático (PAT),52000,Canal Corporativo
+POL-100759,APV / Previsional,Transferencia / Webpay,52000,Equipo Retención A
+POL-100760,Individual Vida,Débito Automático (PAT),115000,Equipo Retención A
+POL-100761,Individual Vida,PAC Bancario,185000,Equipo Retención A
+POL-100762,Individual Vida,Débito Automático (PAT),185000,Equipo Retención B
+POL-100763,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención A
+POL-100764,Individual Vida,Transferencia / Webpay,185000,Cartera Digital
+POL-100765,Salud Complementario,Débito Automático (PAT),115000,Canal Corporativo
+POL-100766,APV / Previsional,PAC Bancario,52000,Canal Corporativo
+POL-100767,APV / Previsional,PAC Bancario,35000,Equipo Retención B
+POL-100768,Individual Vida,PAC Bancario,52000,Equipo Retención B
+POL-100769,APV / Previsional,PAC Bancario,185000,Cartera Digital
+POL-100770,Individual Vida,Débito Automático (PAT),78000,Equipo Retención A
+POL-100771,APV / Previsional,Débito Automático (PAT),115000,Equipo Retención B
+POL-100772,Individual Vida,Transferencia / Webpay,52000,Canal Corporativo
+POL-100773,Individual Vida,PAC Bancario,115000,Equipo Retención B
+POL-100774,APV / Previsional,Transferencia / Webpay,35000,Equipo Retención B
+POL-100775,Individual Vida,Transferencia / Webpay,52000,Equipo Retención A
+POL-100776,Individual Vida,Transferencia / Webpay,78000,Equipo Retención B
+POL-100777,APV / Previsional,PAC Bancario,35000,Cartera Digital
+POL-100778,APV / Previsional,Débito Automático (PAT),115000,Canal Corporativo
+POL-100779,Salud Complementario,Transferencia / Webpay,35000,Equipo Retención A
+POL-100780,Salud Complementario,PAC Bancario,78000,Canal Corporativo
+POL-100781,Salud Complementario,Débito Automático (PAT),52000,Cartera Digital
+POL-100782,Individual Vida,Transferencia / Webpay,78000,Cartera Digital
+POL-100783,Individual Vida,Transferencia / Webpay,35000,Equipo Retención B
+POL-100784,Individual Vida,PAC Bancario,35000,Equipo Retención B
+POL-100785,Pyme Colectivo,Débito Automático (PAT),185000,Equipo Retención B
+POL-100786,Salud Complementario,Débito Automático (PAT),52000,Canal Corporativo
+POL-100787,Salud Complementario,Transferencia / Webpay,115000,Cartera Digital
+POL-100788,Salud Complementario,Descuento por Planilla,290000,Equipo Retención A
+POL-100789,Pyme Colectivo,Débito Automático (PAT),35000,Equipo Retención B
+POL-100790,Individual Vida,Débito Automático (PAT),52000,Canal Corporativo
+POL-100791,Salud Complementario,Transferencia / Webpay,78000,Equipo Retención B
+POL-100792,Salud Complementario,Débito Automático (PAT),290000,Cartera Digital
+POL-100793,Salud Complementario,PAC Bancario,185000,Equipo Retención A
+POL-100794,Individual Vida,Descuento por Planilla,78000,Cartera Digital
+POL-100795,APV / Previsional,Débito Automático (PAT),115000,Canal Corporativo
+POL-100796,Pyme Colectivo,PAC Bancario,35000,Equipo Retención B
+POL-100797,Salud Complementario,Débito Automático (PAT),290000,Cartera Digital
+POL-100798,Salud Complementario,Débito Automático (PAT),290000,Canal Corporativo
+POL-100799,Pyme Colectivo,Transferencia / Webpay,35000,Equipo Retención B
+POL-100800,APV / Previsional,Débito Automático (PAT),52000,Equipo Retención A
+POL-100801,Individual Vida,Descuento por Planilla,35000,Cartera Digital
+POL-100802,Salud Complementario,PAC Bancario,52000,Equipo Retención B
+POL-100803,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención B
+POL-100804,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-100805,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención B
+POL-100806,Pyme Colectivo,Débito Automático (PAT),52000,Cartera Digital
+POL-100807,Pyme Colectivo,Débito Automático (PAT),290000,Equipo Retención B
+POL-100808,Salud Complementario,Débito Automático (PAT),78000,Canal Corporativo
+POL-100809,Individual Vida,PAC Bancario,52000,Cartera Digital
+POL-100810,Pyme Colectivo,Transferencia / Webpay,35000,Equipo Retención B
+POL-100811,APV / Previsional,PAC Bancario,290000,Cartera Digital
+POL-100812,Individual Vida,Transferencia / Webpay,115000,Canal Corporativo
+POL-100813,Pyme Colectivo,Débito Automático (PAT),52000,Canal Corporativo
+POL-100814,APV / Previsional,Débito Automático (PAT),35000,Cartera Digital
+POL-100815,Salud Complementario,PAC Bancario,35000,Equipo Retención B
+POL-100816,Salud Complementario,PAC Bancario,35000,Equipo Retención B
+POL-100817,Individual Vida,Débito Automático (PAT),78000,Canal Corporativo
+POL-100818,Individual Vida,Transferencia / Webpay,185000,Equipo Retención B
+POL-100819,Individual Vida,Transferencia / Webpay,52000,Canal Corporativo
+POL-100820,APV / Previsional,PAC Bancario,115000,Equipo Retención B
+POL-100821,Individual Vida,Débito Automático (PAT),52000,Canal Corporativo
+POL-100822,Individual Vida,Transferencia / Webpay,115000,Equipo Retención A
+POL-100823,Individual Vida,PAC Bancario,115000,Equipo Retención B
+POL-100824,Salud Complementario,Transferencia / Webpay,35000,Equipo Retención B
+POL-100825,Pyme Colectivo,Transferencia / Webpay,52000,Equipo Retención B
+POL-100826,Individual Vida,Transferencia / Webpay,78000,Cartera Digital
+POL-100827,Individual Vida,PAC Bancario,35000,Equipo Retención B
+POL-100828,APV / Previsional,Débito Automático (PAT),52000,Cartera Digital
+POL-100829,Salud Complementario,PAC Bancario,78000,Cartera Digital
+POL-100830,Individual Vida,PAC Bancario,290000,Canal Corporativo
+POL-100831,Salud Complementario,Transferencia / Webpay,52000,Cartera Digital
+POL-100832,Individual Vida,Débito Automático (PAT),115000,Cartera Digital
+POL-100833,Individual Vida,Débito Automático (PAT),52000,Equipo Retención A
+POL-100834,Salud Complementario,Transferencia / Webpay,115000,Equipo Retención B
+POL-100835,Salud Complementario,Transferencia / Webpay,78000,Cartera Digital
+POL-100836,Pyme Colectivo,Descuento por Planilla,185000,Equipo Retención B
+POL-100837,Individual Vida,Transferencia / Webpay,52000,Cartera Digital
+POL-100838,Salud Complementario,PAC Bancario,78000,Canal Corporativo
+POL-100839,Salud Complementario,PAC Bancario,78000,Equipo Retención A
+POL-100840,Individual Vida,Transferencia / Webpay,52000,Cartera Digital
+POL-100841,Salud Complementario,PAC Bancario,35000,Equipo Retención B
+POL-100842,Individual Vida,PAC Bancario,35000,Canal Corporativo
+POL-100843,Pyme Colectivo,Débito Automático (PAT),35000,Equipo Retención B
+POL-100844,Individual Vida,PAC Bancario,185000,Canal Corporativo
+POL-100845,Salud Complementario,Transferencia / Webpay,35000,Equipo Retención A
+POL-100846,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-100847,Pyme Colectivo,Débito Automático (PAT),115000,Equipo Retención B
+POL-100848,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-100849,Salud Complementario,Débito Automático (PAT),78000,Cartera Digital
+POL-100850,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-100851,APV / Previsional,Débito Automático (PAT),290000,Equipo Retención B
+POL-100852,Individual Vida,Descuento por Planilla,185000,Cartera Digital
+POL-100853,APV / Previsional,PAC Bancario,185000,Equipo Retención A
+POL-100854,Individual Vida,Débito Automático (PAT),52000,Equipo Retención B
+POL-100855,Individual Vida,Débito Automático (PAT),115000,Cartera Digital
+POL-100856,Individual Vida,PAC Bancario,35000,Equipo Retención B
+POL-100857,Salud Complementario,Débito Automático (PAT),35000,Canal Corporativo
+POL-100858,Salud Complementario,Transferencia / Webpay,35000,Cartera Digital
+POL-100859,Individual Vida,PAC Bancario,78000,Canal Corporativo
+POL-100860,APV / Previsional,Transferencia / Webpay,52000,Equipo Retención A
+POL-100861,Salud Complementario,Débito Automático (PAT),78000,Canal Corporativo
+POL-100862,Salud Complementario,PAC Bancario,35000,Cartera Digital
+POL-100863,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-100864,Salud Complementario,Descuento por Planilla,115000,Cartera Digital
+POL-100865,Salud Complementario,PAC Bancario,52000,Canal Corporativo
+POL-100866,Individual Vida,Débito Automático (PAT),115000,Canal Corporativo
+POL-100867,Individual Vida,Débito Automático (PAT),35000,Equipo Retención B
+POL-100868,APV / Previsional,Débito Automático (PAT),115000,Equipo Retención A
+POL-100869,Pyme Colectivo,PAC Bancario,78000,Cartera Digital
+POL-100870,Individual Vida,Débito Automático (PAT),35000,Equipo Retención B
+POL-100871,Individual Vida,PAC Bancario,35000,Equipo Retención B
+POL-100872,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención B
+POL-100873,Salud Complementario,PAC Bancario,115000,Cartera Digital
+POL-100874,Individual Vida,Transferencia / Webpay,52000,Cartera Digital
+POL-100875,Individual Vida,Transferencia / Webpay,52000,Cartera Digital
+POL-100876,APV / Previsional,Transferencia / Webpay,185000,Equipo Retención A
+POL-100877,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención B
+POL-100878,Individual Vida,Débito Automático (PAT),52000,Canal Corporativo
+POL-100879,Individual Vida,PAC Bancario,52000,Canal Corporativo
+POL-100880,Individual Vida,Débito Automático (PAT),35000,Equipo Retención B
+POL-100881,Salud Complementario,Débito Automático (PAT),78000,Canal Corporativo
+POL-100882,Individual Vida,Débito Automático (PAT),52000,Equipo Retención A
+POL-100883,Individual Vida,Débito Automático (PAT),290000,Equipo Retención A
+POL-100884,APV / Previsional,Débito Automático (PAT),52000,Cartera Digital
+POL-100885,Individual Vida,Transferencia / Webpay,52000,Cartera Digital
+POL-100886,Salud Complementario,Débito Automático (PAT),78000,Cartera Digital
+POL-100887,Individual Vida,PAC Bancario,185000,Cartera Digital
+POL-100888,Individual Vida,Débito Automático (PAT),115000,Cartera Digital
+POL-100889,Individual Vida,PAC Bancario,52000,Canal Corporativo
+POL-100890,APV / Previsional,Débito Automático (PAT),115000,Canal Corporativo
+POL-100891,APV / Previsional,Transferencia / Webpay,78000,Cartera Digital
+POL-100892,APV / Previsional,Transferencia / Webpay,52000,Equipo Retención A
+POL-100893,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-100894,Salud Complementario,Descuento por Planilla,52000,Equipo Retención A
+POL-100895,Individual Vida,Descuento por Planilla,35000,Equipo Retención A
+POL-100896,Individual Vida,Transferencia / Webpay,185000,Equipo Retención B
+POL-100897,APV / Previsional,Transferencia / Webpay,52000,Equipo Retención B
+POL-100898,Individual Vida,Débito Automático (PAT),290000,Cartera Digital
+POL-100899,Individual Vida,PAC Bancario,78000,Equipo Retención A
+POL-100900,Individual Vida,Débito Automático (PAT),78000,Canal Corporativo
+POL-100901,Individual Vida,Débito Automático (PAT),78000,Equipo Retención B
+POL-100902,Individual Vida,Descuento por Planilla,35000,Equipo Retención B
+POL-100903,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención A
+POL-100904,Salud Complementario,Transferencia / Webpay,35000,Equipo Retención B
+POL-100905,APV / Previsional,Transferencia / Webpay,78000,Equipo Retención B
+POL-100906,APV / Previsional,Transferencia / Webpay,52000,Canal Corporativo
+POL-100907,Individual Vida,Descuento por Planilla,115000,Equipo Retención A
+POL-100908,Individual Vida,Débito Automático (PAT),35000,Equipo Retención B
+POL-100909,Individual Vida,Débito Automático (PAT),35000,Equipo Retención A
+POL-100910,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-100911,Individual Vida,Débito Automático (PAT),185000,Canal Corporativo
+POL-100912,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención A
+POL-100913,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-100914,Salud Complementario,Transferencia / Webpay,78000,Canal Corporativo
+POL-100915,Salud Complementario,PAC Bancario,35000,Equipo Retención B
+POL-100916,Individual Vida,Débito Automático (PAT),290000,Equipo Retención A
+POL-100917,Pyme Colectivo,PAC Bancario,78000,Equipo Retención B
+POL-100918,APV / Previsional,Débito Automático (PAT),52000,Equipo Retención A
+POL-100919,Individual Vida,Débito Automático (PAT),78000,Equipo Retención A
+POL-100920,APV / Previsional,Transferencia / Webpay,35000,Equipo Retención B
+POL-100921,Salud Complementario,PAC Bancario,290000,Canal Corporativo
+POL-100922,APV / Previsional,Transferencia / Webpay,35000,Cartera Digital
+POL-100923,APV / Previsional,Débito Automático (PAT),78000,Canal Corporativo
+POL-100924,Salud Complementario,Transferencia / Webpay,35000,Canal Corporativo
+POL-100925,Individual Vida,PAC Bancario,115000,Equipo Retención B
+POL-100926,Individual Vida,PAC Bancario,115000,Canal Corporativo
+POL-100927,Salud Complementario,PAC Bancario,78000,Canal Corporativo
+POL-100928,Salud Complementario,Transferencia / Webpay,78000,Cartera Digital
+POL-100929,Individual Vida,PAC Bancario,185000,Canal Corporativo
+POL-100930,Individual Vida,PAC Bancario,35000,Cartera Digital
+POL-100931,APV / Previsional,Descuento por Planilla,52000,Equipo Retención B
+POL-100932,Pyme Colectivo,Transferencia / Webpay,35000,Cartera Digital
+POL-100933,Salud Complementario,Débito Automático (PAT),290000,Equipo Retención A
+POL-100934,Individual Vida,Transferencia / Webpay,52000,Equipo Retención A
+POL-100935,Individual Vida,Débito Automático (PAT),115000,Cartera Digital
+POL-100936,Individual Vida,Débito Automático (PAT),78000,Equipo Retención A
+POL-100937,Pyme Colectivo,PAC Bancario,35000,Equipo Retención B
+POL-100938,Individual Vida,Descuento por Planilla,35000,Equipo Retención A
+POL-100939,Salud Complementario,Descuento por Planilla,52000,Cartera Digital
+POL-100940,Individual Vida,Débito Automático (PAT),52000,Equipo Retención B
+POL-100941,Salud Complementario,PAC Bancario,35000,Equipo Retención A
+POL-100942,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención B
+POL-100943,APV / Previsional,Descuento por Planilla,185000,Cartera Digital
+POL-100944,Individual Vida,Descuento por Planilla,290000,Equipo Retención A
+POL-100945,Individual Vida,PAC Bancario,52000,Equipo Retención B
+POL-100946,Individual Vida,Transferencia / Webpay,52000,Equipo Retención B
+POL-100947,Pyme Colectivo,Transferencia / Webpay,35000,Equipo Retención A
+POL-100948,APV / Previsional,PAC Bancario,78000,Equipo Retención B
+POL-100949,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención B
+POL-100950,Salud Complementario,PAC Bancario,35000,Cartera Digital
+POL-100951,Salud Complementario,PAC Bancario,35000,Cartera Digital
+POL-100952,Individual Vida,PAC Bancario,115000,Cartera Digital
+POL-100953,Pyme Colectivo,Débito Automático (PAT),78000,Cartera Digital
+POL-100954,Salud Complementario,Descuento por Planilla,35000,Cartera Digital
+POL-100955,Individual Vida,Débito Automático (PAT),78000,Cartera Digital
+POL-100956,Salud Complementario,PAC Bancario,52000,Equipo Retención A
+POL-100957,Individual Vida,PAC Bancario,52000,Cartera Digital
+POL-100958,Individual Vida,PAC Bancario,115000,Equipo Retención B
+POL-100959,APV / Previsional,PAC Bancario,115000,Equipo Retención A
+POL-100960,Individual Vida,Débito Automático (PAT),52000,Equipo Retención B
+POL-100961,Salud Complementario,Débito Automático (PAT),185000,Cartera Digital
+POL-100962,Individual Vida,PAC Bancario,52000,Cartera Digital
+POL-100963,Individual Vida,PAC Bancario,115000,Equipo Retención B
+POL-100964,Individual Vida,Débito Automático (PAT),52000,Equipo Retención B
+POL-100965,Individual Vida,Transferencia / Webpay,185000,Equipo Retención B
+POL-100966,APV / Previsional,PAC Bancario,185000,Canal Corporativo
+POL-100967,Individual Vida,PAC Bancario,35000,Canal Corporativo
+POL-100968,Salud Complementario,Transferencia / Webpay,185000,Canal Corporativo
+POL-100969,Salud Complementario,Débito Automático (PAT),115000,Canal Corporativo
+POL-100970,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención A
+POL-100971,Pyme Colectivo,Transferencia / Webpay,35000,Cartera Digital
+POL-100972,APV / Previsional,PAC Bancario,115000,Equipo Retención B
+POL-100973,Individual Vida,PAC Bancario,185000,Cartera Digital
+POL-100974,Individual Vida,Transferencia / Webpay,52000,Equipo Retención B
+POL-100975,Individual Vida,Transferencia / Webpay,290000,Cartera Digital
+POL-100976,Salud Complementario,Descuento por Planilla,35000,Equipo Retención A
+POL-100977,Individual Vida,PAC Bancario,35000,Canal Corporativo
+POL-100978,Salud Complementario,PAC Bancario,78000,Cartera Digital
+POL-100979,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención B
+POL-100980,Individual Vida,Débito Automático (PAT),78000,Cartera Digital
+POL-100981,APV / Previsional,PAC Bancario,35000,Equipo Retención A
+POL-100982,Individual Vida,Débito Automático (PAT),290000,Equipo Retención A
+POL-100983,Individual Vida,Descuento por Planilla,35000,Cartera Digital
+POL-100984,APV / Previsional,PAC Bancario,35000,Canal Corporativo
+POL-100985,Salud Complementario,PAC Bancario,35000,Equipo Retención B
+POL-100986,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención A
+POL-100987,Salud Complementario,Débito Automático (PAT),185000,Equipo Retención A
+POL-100988,Individual Vida,Débito Automático (PAT),78000,Cartera Digital
+POL-100989,APV / Previsional,Débito Automático (PAT),115000,Equipo Retención A
+POL-100990,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención A
+POL-100991,Salud Complementario,PAC Bancario,78000,Equipo Retención B
+POL-100992,Individual Vida,Transferencia / Webpay,52000,Canal Corporativo
+POL-100993,Salud Complementario,Transferencia / Webpay,52000,Equipo Retención B
+POL-100994,Individual Vida,PAC Bancario,35000,Canal Corporativo
+POL-100995,Individual Vida,Débito Automático (PAT),78000,Equipo Retención B
+POL-100996,Pyme Colectivo,Transferencia / Webpay,78000,Cartera Digital
+POL-100997,Individual Vida,Transferencia / Webpay,115000,Equipo Retención A
+POL-100998,Pyme Colectivo,Débito Automático (PAT),52000,Canal Corporativo
+POL-100999,Salud Complementario,Transferencia / Webpay,35000,Cartera Digital
+POL-101000,Individual Vida,Débito Automático (PAT),78000,Equipo Retención A
+POL-101001,Salud Complementario,Transferencia / Webpay,35000,Equipo Retención A
+POL-101002,APV / Previsional,Descuento por Planilla,185000,Equipo Retención A
+POL-101003,APV / Previsional,Débito Automático (PAT),78000,Equipo Retención B
+POL-101004,APV / Previsional,Transferencia / Webpay,35000,Cartera Digital
+POL-101005,Salud Complementario,PAC Bancario,290000,Cartera Digital
+POL-101006,Salud Complementario,Descuento por Planilla,78000,Equipo Retención A
+POL-101007,APV / Previsional,PAC Bancario,35000,Canal Corporativo
+POL-101008,Individual Vida,Transferencia / Webpay,78000,Cartera Digital
+POL-101009,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-101010,Individual Vida,Débito Automático (PAT),115000,Canal Corporativo
+POL-101011,Pyme Colectivo,Débito Automático (PAT),115000,Canal Corporativo
+POL-101012,Pyme Colectivo,Descuento por Planilla,290000,Canal Corporativo
+POL-101013,Individual Vida,Transferencia / Webpay,78000,Canal Corporativo
+POL-101014,APV / Previsional,Transferencia / Webpay,52000,Cartera Digital
+POL-101015,Pyme Colectivo,Descuento por Planilla,115000,Equipo Retención A
+POL-101016,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-101017,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención B
+POL-101018,Pyme Colectivo,Débito Automático (PAT),78000,Equipo Retención B
+POL-101019,Individual Vida,Débito Automático (PAT),35000,Equipo Retención A
+POL-101020,Salud Complementario,Débito Automático (PAT),52000,Cartera Digital
+POL-101021,Individual Vida,PAC Bancario,185000,Equipo Retención A
+POL-101022,Pyme Colectivo,Débito Automático (PAT),185000,Canal Corporativo
+POL-101023,Pyme Colectivo,Débito Automático (PAT),35000,Cartera Digital
+POL-101024,Pyme Colectivo,Débito Automático (PAT),35000,Cartera Digital
+POL-101025,Salud Complementario,Débito Automático (PAT),52000,Canal Corporativo
+POL-101026,APV / Previsional,Descuento por Planilla,185000,Equipo Retención B
+POL-101027,APV / Previsional,Transferencia / Webpay,35000,Canal Corporativo
+POL-101028,Individual Vida,Descuento por Planilla,115000,Equipo Retención A
+POL-101029,APV / Previsional,Débito Automático (PAT),35000,Canal Corporativo
+POL-101030,Individual Vida,Débito Automático (PAT),78000,Equipo Retención B
+POL-101031,Salud Complementario,Transferencia / Webpay,52000,Canal Corporativo
+POL-101032,Individual Vida,Débito Automático (PAT),115000,Equipo Retención A
+POL-101033,Individual Vida,Débito Automático (PAT),35000,Equipo Retención A
+POL-101034,Individual Vida,Débito Automático (PAT),78000,Equipo Retención B
+POL-101035,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención A
+POL-101036,Individual Vida,Débito Automático (PAT),115000,Equipo Retención A
+POL-101037,APV / Previsional,Débito Automático (PAT),185000,Canal Corporativo
+POL-101038,Individual Vida,PAC Bancario,35000,Cartera Digital
+POL-101039,Individual Vida,Débito Automático (PAT),185000,Equipo Retención A
+POL-101040,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención A
+POL-101041,APV / Previsional,Transferencia / Webpay,35000,Equipo Retención B
+POL-101042,Individual Vida,Débito Automático (PAT),52000,Equipo Retención B
+POL-101043,Salud Complementario,Débito Automático (PAT),35000,Canal Corporativo
+POL-101044,APV / Previsional,Transferencia / Webpay,115000,Canal Corporativo
+POL-101045,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención A
+POL-101046,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-101047,Individual Vida,PAC Bancario,78000,Cartera Digital
+POL-101048,APV / Previsional,Débito Automático (PAT),115000,Canal Corporativo
+POL-101049,Individual Vida,PAC Bancario,185000,Equipo Retención B
+POL-101050,APV / Previsional,Transferencia / Webpay,78000,Equipo Retención A
+POL-101051,Salud Complementario,Débito Automático (PAT),290000,Equipo Retención A
+POL-101052,Pyme Colectivo,PAC Bancario,78000,Cartera Digital
+POL-101053,APV / Previsional,PAC Bancario,52000,Canal Corporativo
+POL-101054,Pyme Colectivo,Débito Automático (PAT),115000,Cartera Digital
+POL-101055,Individual Vida,PAC Bancario,52000,Cartera Digital
+POL-101056,APV / Previsional,Débito Automático (PAT),52000,Canal Corporativo
+POL-101057,Salud Complementario,PAC Bancario,52000,Equipo Retención B
+POL-101058,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención A
+POL-101059,Salud Complementario,PAC Bancario,115000,Equipo Retención B
+POL-101060,APV / Previsional,Débito Automático (PAT),52000,Canal Corporativo
+POL-101061,Pyme Colectivo,Transferencia / Webpay,52000,Canal Corporativo
+POL-101062,APV / Previsional,Débito Automático (PAT),52000,Equipo Retención A
+POL-101063,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención B
+POL-101064,Salud Complementario,PAC Bancario,35000,Equipo Retención A
+POL-101065,APV / Previsional,Transferencia / Webpay,115000,Cartera Digital
+POL-101066,Individual Vida,PAC Bancario,52000,Cartera Digital
+POL-101067,Individual Vida,PAC Bancario,52000,Cartera Digital
+POL-101068,Individual Vida,Transferencia / Webpay,35000,Equipo Retención B
+POL-101069,Individual Vida,Transferencia / Webpay,35000,Cartera Digital
+POL-101070,Individual Vida,Débito Automático (PAT),185000,Equipo Retención A
+POL-101071,Individual Vida,PAC Bancario,52000,Equipo Retención B
+POL-101072,Individual Vida,Transferencia / Webpay,35000,Equipo Retención A
+POL-101073,Individual Vida,Descuento por Planilla,52000,Canal Corporativo
+POL-101074,Pyme Colectivo,Transferencia / Webpay,52000,Equipo Retención B
+POL-101075,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención A
+POL-101076,Individual Vida,Débito Automático (PAT),52000,Equipo Retención A
+POL-101077,Salud Complementario,PAC Bancario,78000,Equipo Retención B
+POL-101078,Individual Vida,Transferencia / Webpay,78000,Canal Corporativo
+POL-101079,Pyme Colectivo,PAC Bancario,52000,Equipo Retención B
+POL-101080,APV / Previsional,PAC Bancario,52000,Cartera Digital
+POL-101081,Individual Vida,Transferencia / Webpay,290000,Cartera Digital
+POL-101082,Salud Complementario,Débito Automático (PAT),52000,Canal Corporativo
+POL-101083,APV / Previsional,Transferencia / Webpay,52000,Equipo Retención A
+POL-101084,Pyme Colectivo,Débito Automático (PAT),35000,Equipo Retención A
+POL-101085,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención A
+POL-101086,Salud Complementario,PAC Bancario,115000,Equipo Retención B
+POL-101087,Individual Vida,Transferencia / Webpay,35000,Equipo Retención B
+POL-101088,Pyme Colectivo,Débito Automático (PAT),115000,Canal Corporativo
+POL-101089,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-101090,Pyme Colectivo,Descuento por Planilla,52000,Equipo Retención A
+POL-101091,Salud Complementario,Débito Automático (PAT),115000,Cartera Digital
+POL-101092,Salud Complementario,PAC Bancario,52000,Equipo Retención B
+POL-101093,Salud Complementario,PAC Bancario,78000,Equipo Retención B
+POL-101094,Individual Vida,PAC Bancario,35000,Equipo Retención B
+POL-101095,Individual Vida,PAC Bancario,115000,Cartera Digital
+POL-101096,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-101097,Individual Vida,PAC Bancario,185000,Canal Corporativo
+POL-101098,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención B
+POL-101099,Individual Vida,PAC Bancario,185000,Equipo Retención A
+POL-101100,Individual Vida,Débito Automático (PAT),52000,Cartera Digital
+POL-101101,Pyme Colectivo,PAC Bancario,115000,Equipo Retención B
+POL-101102,APV / Previsional,Débito Automático (PAT),52000,Cartera Digital
+POL-101103,Pyme Colectivo,Débito Automático (PAT),185000,Cartera Digital
+POL-101104,Pyme Colectivo,Débito Automático (PAT),35000,Canal Corporativo
+POL-101105,Individual Vida,Débito Automático (PAT),35000,Equipo Retención B
+POL-101106,Individual Vida,Transferencia / Webpay,52000,Canal Corporativo
+POL-101107,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención B
+POL-101108,Salud Complementario,Descuento por Planilla,35000,Cartera Digital
+POL-101109,Individual Vida,Descuento por Planilla,185000,Canal Corporativo
+POL-101110,APV / Previsional,PAC Bancario,290000,Cartera Digital
+POL-101111,Individual Vida,Débito Automático (PAT),52000,Equipo Retención B
+POL-101112,Individual Vida,Débito Automático (PAT),185000,Equipo Retención A
+POL-101113,Salud Complementario,Transferencia / Webpay,78000,Canal Corporativo
+POL-101114,Salud Complementario,Débito Automático (PAT),52000,Canal Corporativo
+POL-101115,Salud Complementario,Débito Automático (PAT),115000,Cartera Digital
+POL-101116,Individual Vida,PAC Bancario,78000,Cartera Digital
+POL-101117,APV / Previsional,Transferencia / Webpay,290000,Equipo Retención A
+POL-101118,Individual Vida,Transferencia / Webpay,52000,Canal Corporativo
+POL-101119,Individual Vida,Débito Automático (PAT),78000,Equipo Retención B
+POL-101120,APV / Previsional,PAC Bancario,35000,Equipo Retención B
+POL-101121,Pyme Colectivo,Débito Automático (PAT),35000,Canal Corporativo
+POL-101122,APV / Previsional,Débito Automático (PAT),35000,Canal Corporativo
+POL-101123,APV / Previsional,Transferencia / Webpay,290000,Canal Corporativo
+POL-101124,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención A
+POL-101125,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención B
+POL-101126,Individual Vida,Débito Automático (PAT),78000,Equipo Retención B
+POL-101127,Salud Complementario,Transferencia / Webpay,52000,Cartera Digital
+POL-101128,Individual Vida,Transferencia / Webpay,35000,Cartera Digital
+POL-101129,Individual Vida,PAC Bancario,52000,Canal Corporativo
+POL-101130,APV / Previsional,Transferencia / Webpay,52000,Cartera Digital
+POL-101131,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención A
+POL-101132,Individual Vida,PAC Bancario,78000,Equipo Retención B
+POL-101133,Individual Vida,Débito Automático (PAT),35000,Equipo Retención B
+POL-101134,Salud Complementario,Débito Automático (PAT),35000,Cartera Digital
+POL-101135,Individual Vida,PAC Bancario,35000,Canal Corporativo
+POL-101136,APV / Previsional,Descuento por Planilla,52000,Cartera Digital
+POL-101137,Salud Complementario,Débito Automático (PAT),185000,Canal Corporativo
+POL-101138,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención A
+POL-101139,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención B
+POL-101140,APV / Previsional,Débito Automático (PAT),52000,Equipo Retención A
+POL-101141,Individual Vida,Descuento por Planilla,52000,Equipo Retención B
+POL-101142,Salud Complementario,PAC Bancario,35000,Equipo Retención A
+POL-101143,Salud Complementario,PAC Bancario,185000,Cartera Digital
+POL-101144,Individual Vida,Transferencia / Webpay,115000,Equipo Retención A
+POL-101145,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención A
+POL-101146,APV / Previsional,PAC Bancario,78000,Cartera Digital
+POL-101147,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-101148,APV / Previsional,PAC Bancario,78000,Equipo Retención B
+POL-101149,APV / Previsional,Descuento por Planilla,185000,Cartera Digital
+POL-101150,APV / Previsional,Transferencia / Webpay,78000,Equipo Retención A
+POL-101151,APV / Previsional,Débito Automático (PAT),78000,Equipo Retención A
+POL-101152,Salud Complementario,Transferencia / Webpay,35000,Equipo Retención A
+POL-101153,Salud Complementario,Débito Automático (PAT),35000,Canal Corporativo
+POL-101154,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención B
+POL-101155,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención A
+POL-101156,Individual Vida,Débito Automático (PAT),115000,Equipo Retención B
+POL-101157,APV / Previsional,PAC Bancario,115000,Equipo Retención A
+POL-101158,APV / Previsional,PAC Bancario,35000,Cartera Digital
+POL-101159,Individual Vida,Descuento por Planilla,115000,Cartera Digital
+POL-101160,APV / Previsional,PAC Bancario,35000,Equipo Retención B
+POL-101161,Individual Vida,PAC Bancario,52000,Equipo Retención B
+POL-101162,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-101163,APV / Previsional,Débito Automático (PAT),52000,Canal Corporativo
+POL-101164,Individual Vida,PAC Bancario,52000,Cartera Digital
+POL-101165,APV / Previsional,Débito Automático (PAT),52000,Equipo Retención A
+POL-101166,APV / Previsional,Transferencia / Webpay,52000,Canal Corporativo
+POL-101167,Salud Complementario,Débito Automático (PAT),290000,Cartera Digital
+POL-101168,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-101169,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-101170,Salud Complementario,Débito Automático (PAT),35000,Canal Corporativo
+POL-101171,Pyme Colectivo,Débito Automático (PAT),78000,Equipo Retención B
+POL-101172,Salud Complementario,Transferencia / Webpay,35000,Cartera Digital
+POL-101173,Individual Vida,Débito Automático (PAT),115000,Equipo Retención B
+POL-101174,Salud Complementario,PAC Bancario,78000,Equipo Retención B
+POL-101175,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención A
+POL-101176,APV / Previsional,Débito Automático (PAT),78000,Equipo Retención A
+POL-101177,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-101178,APV / Previsional,Transferencia / Webpay,35000,Canal Corporativo
+POL-101179,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención A
+POL-101180,Pyme Colectivo,Transferencia / Webpay,78000,Equipo Retención A
+POL-101181,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-101182,Salud Complementario,Transferencia / Webpay,35000,Canal Corporativo
+POL-101183,Pyme Colectivo,Débito Automático (PAT),290000,Canal Corporativo
+POL-101184,Individual Vida,PAC Bancario,35000,Equipo Retención A
+POL-101185,Pyme Colectivo,PAC Bancario,115000,Cartera Digital
+POL-101186,Salud Complementario,Descuento por Planilla,115000,Equipo Retención A
+POL-101187,Individual Vida,Débito Automático (PAT),52000,Equipo Retención A
+POL-101188,Individual Vida,Débito Automático (PAT),35000,Equipo Retención B
+POL-101189,APV / Previsional,Débito Automático (PAT),35000,Canal Corporativo
+POL-101190,Individual Vida,Transferencia / Webpay,78000,Cartera Digital
+POL-101191,Salud Complementario,PAC Bancario,78000,Equipo Retención B
+POL-101192,Individual Vida,Transferencia / Webpay,115000,Canal Corporativo
+POL-101193,Salud Complementario,Débito Automático (PAT),185000,Equipo Retención A
+POL-101194,Individual Vida,Débito Automático (PAT),78000,Cartera Digital
+POL-101195,APV / Previsional,Débito Automático (PAT),35000,Canal Corporativo
+POL-101196,Pyme Colectivo,Descuento por Planilla,35000,Equipo Retención A
+POL-101197,Pyme Colectivo,PAC Bancario,115000,Equipo Retención B
+POL-101198,APV / Previsional,Descuento por Planilla,35000,Cartera Digital
+POL-101199,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-101200,APV / Previsional,PAC Bancario,115000,Equipo Retención B
+POL-101201,Individual Vida,PAC Bancario,52000,Equipo Retención A
+POL-101202,Individual Vida,Débito Automático (PAT),185000,Equipo Retención A
+POL-101203,Individual Vida,Transferencia / Webpay,78000,Canal Corporativo
+POL-101204,Salud Complementario,Descuento por Planilla,35000,Equipo Retención A
+POL-101205,APV / Previsional,Transferencia / Webpay,185000,Cartera Digital
+POL-101206,Salud Complementario,Transferencia / Webpay,52000,Canal Corporativo
+POL-101207,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-101208,Individual Vida,Débito Automático (PAT),52000,Canal Corporativo
+POL-101209,Pyme Colectivo,Descuento por Planilla,35000,Canal Corporativo
+POL-101210,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-101211,Salud Complementario,Transferencia / Webpay,35000,Equipo Retención A
+POL-101212,Individual Vida,Transferencia / Webpay,52000,Equipo Retención B
+POL-101213,APV / Previsional,PAC Bancario,52000,Cartera Digital
+POL-101214,Salud Complementario,Descuento por Planilla,115000,Equipo Retención A
+POL-101215,Individual Vida,Débito Automático (PAT),115000,Canal Corporativo
+POL-101216,Individual Vida,Débito Automático (PAT),35000,Equipo Retención A
+POL-101217,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención A
+POL-101218,Salud Complementario,Débito Automático (PAT),52000,Cartera Digital
+POL-101219,Individual Vida,Débito Automático (PAT),35000,Equipo Retención A
+POL-101220,Pyme Colectivo,Débito Automático (PAT),115000,Equipo Retención A
+POL-101221,Individual Vida,Transferencia / Webpay,115000,Equipo Retención A
+POL-101222,Salud Complementario,Descuento por Planilla,35000,Canal Corporativo
+POL-101223,Pyme Colectivo,Débito Automático (PAT),52000,Equipo Retención A
+POL-101224,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención B
+POL-101225,Salud Complementario,Descuento por Planilla,78000,Equipo Retención A
+POL-101226,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-101227,Individual Vida,Débito Automático (PAT),290000,Equipo Retención A
+POL-101228,Pyme Colectivo,Débito Automático (PAT),115000,Equipo Retención A
+POL-101229,Salud Complementario,PAC Bancario,52000,Canal Corporativo
+POL-101230,APV / Previsional,Débito Automático (PAT),78000,Equipo Retención B
+POL-101231,Individual Vida,Descuento por Planilla,185000,Equipo Retención A
+POL-101232,Individual Vida,Débito Automático (PAT),78000,Equipo Retención B
+POL-101233,Individual Vida,PAC Bancario,35000,Cartera Digital
+POL-101234,Salud Complementario,Débito Automático (PAT),52000,Canal Corporativo
+POL-101235,Individual Vida,PAC Bancario,115000,Equipo Retención B
+POL-101236,APV / Previsional,PAC Bancario,78000,Canal Corporativo
+POL-101237,Salud Complementario,Transferencia / Webpay,78000,Equipo Retención A
+POL-101238,Pyme Colectivo,Transferencia / Webpay,185000,Cartera Digital
+POL-101239,Individual Vida,PAC Bancario,185000,Canal Corporativo
+POL-101240,APV / Previsional,Descuento por Planilla,185000,Equipo Retención A
+POL-101241,APV / Previsional,Transferencia / Webpay,35000,Equipo Retención B
+POL-101242,APV / Previsional,Transferencia / Webpay,78000,Cartera Digital
+POL-101243,APV / Previsional,Débito Automático (PAT),115000,Cartera Digital
+POL-101244,APV / Previsional,Débito Automático (PAT),115000,Equipo Retención B
+POL-101245,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención B
+POL-101246,Individual Vida,PAC Bancario,35000,Cartera Digital
+POL-101247,Individual Vida,Débito Automático (PAT),115000,Canal Corporativo
+POL-101248,Pyme Colectivo,Débito Automático (PAT),115000,Cartera Digital
+POL-101249,Salud Complementario,Transferencia / Webpay,35000,Equipo Retención B
+POL-101250,APV / Previsional,Transferencia / Webpay,52000,Canal Corporativo
+POL-101251,Salud Complementario,Descuento por Planilla,35000,Equipo Retención A
+POL-101252,Individual Vida,Débito Automático (PAT),52000,Cartera Digital
+POL-101253,Individual Vida,PAC Bancario,35000,Equipo Retención B
+POL-101254,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención A
+POL-101255,Salud Complementario,Débito Automático (PAT),78000,Cartera Digital
+POL-101256,Individual Vida,Débito Automático (PAT),78000,Cartera Digital
+POL-101257,Salud Complementario,Débito Automático (PAT),78000,Canal Corporativo
+POL-101258,Individual Vida,Débito Automático (PAT),115000,Equipo Retención B
+POL-101259,Salud Complementario,Transferencia / Webpay,35000,Equipo Retención A
+POL-101260,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-101261,APV / Previsional,Transferencia / Webpay,185000,Canal Corporativo
+POL-101262,Individual Vida,PAC Bancario,35000,Equipo Retención A
+POL-101263,Salud Complementario,Débito Automático (PAT),290000,Equipo Retención A
+POL-101264,Individual Vida,PAC Bancario,115000,Cartera Digital
+POL-101265,Individual Vida,Débito Automático (PAT),78000,Equipo Retención A
+POL-101266,Individual Vida,PAC Bancario,290000,Cartera Digital
+POL-101267,Salud Complementario,Débito Automático (PAT),35000,Canal Corporativo
+POL-101268,Salud Complementario,Débito Automático (PAT),52000,Canal Corporativo
+POL-101269,Individual Vida,Débito Automático (PAT),78000,Equipo Retención A
+POL-101270,Salud Complementario,PAC Bancario,52000,Cartera Digital
+POL-101271,APV / Previsional,Descuento por Planilla,185000,Equipo Retención B
+POL-101272,APV / Previsional,Débito Automático (PAT),35000,Canal Corporativo
+POL-101273,Individual Vida,Transferencia / Webpay,78000,Cartera Digital
+POL-101274,Salud Complementario,PAC Bancario,78000,Cartera Digital
+POL-101275,Individual Vida,Descuento por Planilla,78000,Cartera Digital
+POL-101276,Individual Vida,Transferencia / Webpay,52000,Equipo Retención A
+POL-101277,Pyme Colectivo,PAC Bancario,52000,Equipo Retención B
+POL-101278,Individual Vida,PAC Bancario,115000,Equipo Retención A
+POL-101279,Salud Complementario,Transferencia / Webpay,35000,Canal Corporativo
+POL-101280,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención A
+POL-101281,APV / Previsional,Débito Automático (PAT),78000,Cartera Digital
+POL-101282,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención A
+POL-101283,Individual Vida,Transferencia / Webpay,115000,Cartera Digital
+POL-101284,Individual Vida,Transferencia / Webpay,35000,Equipo Retención B
+POL-101285,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención A
+POL-101286,Individual Vida,PAC Bancario,185000,Equipo Retención A
+POL-101287,Individual Vida,PAC Bancario,52000,Equipo Retención A
+POL-101288,Individual Vida,Débito Automático (PAT),290000,Cartera Digital
+POL-101289,Individual Vida,Descuento por Planilla,52000,Cartera Digital
+POL-101290,Individual Vida,Débito Automático (PAT),35000,Equipo Retención A
+POL-101291,Individual Vida,Débito Automático (PAT),52000,Equipo Retención A
+POL-101292,Salud Complementario,PAC Bancario,290000,Equipo Retención B
+POL-101293,Salud Complementario,Transferencia / Webpay,52000,Equipo Retención B
+POL-101294,APV / Previsional,Débito Automático (PAT),185000,Canal Corporativo
+POL-101295,Individual Vida,PAC Bancario,185000,Equipo Retención B
+POL-101296,Individual Vida,PAC Bancario,52000,Equipo Retención B
+POL-101297,Individual Vida,Débito Automático (PAT),35000,Equipo Retención B
+POL-101298,Salud Complementario,Débito Automático (PAT),115000,Cartera Digital
+POL-101299,APV / Previsional,PAC Bancario,52000,Equipo Retención B
+POL-101300,Individual Vida,Débito Automático (PAT),115000,Equipo Retención B
+POL-101301,Pyme Colectivo,Descuento por Planilla,52000,Equipo Retención A
+POL-101302,Individual Vida,Transferencia / Webpay,52000,Cartera Digital
+POL-101303,Salud Complementario,Descuento por Planilla,115000,Canal Corporativo
+POL-101304,APV / Previsional,Débito Automático (PAT),52000,Canal Corporativo
+POL-101305,APV / Previsional,Descuento por Planilla,52000,Equipo Retención B
+POL-101306,APV / Previsional,Débito Automático (PAT),52000,Canal Corporativo
+POL-101307,APV / Previsional,Débito Automático (PAT),52000,Canal Corporativo
+POL-101308,Individual Vida,Débito Automático (PAT),78000,Canal Corporativo
+POL-101309,APV / Previsional,Débito Automático (PAT),115000,Equipo Retención B
+POL-101310,Individual Vida,PAC Bancario,52000,Canal Corporativo
+POL-101311,APV / Previsional,PAC Bancario,78000,Equipo Retención B
+POL-101312,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención A
+POL-101313,APV / Previsional,PAC Bancario,52000,Equipo Retención A
+POL-101314,Salud Complementario,Débito Automático (PAT),52000,Canal Corporativo
+POL-101315,Salud Complementario,PAC Bancario,185000,Equipo Retención A
+POL-101316,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención B
+POL-101317,APV / Previsional,Transferencia / Webpay,78000,Equipo Retención A
+POL-101318,Individual Vida,Transferencia / Webpay,78000,Canal Corporativo
+POL-101319,Individual Vida,PAC Bancario,35000,Equipo Retención B
+POL-101320,Individual Vida,Débito Automático (PAT),78000,Cartera Digital
+POL-101321,Individual Vida,Débito Automático (PAT),78000,Equipo Retención B
+POL-101322,APV / Previsional,Transferencia / Webpay,78000,Equipo Retención A
+POL-101323,Individual Vida,Débito Automático (PAT),52000,Cartera Digital
+POL-101324,Pyme Colectivo,Débito Automático (PAT),35000,Equipo Retención B
+POL-101325,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-101326,Individual Vida,PAC Bancario,290000,Cartera Digital
+POL-101327,APV / Previsional,PAC Bancario,52000,Cartera Digital
+POL-101328,Salud Complementario,Transferencia / Webpay,52000,Equipo Retención B
+POL-101329,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención A
+POL-101330,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención B
+POL-101331,APV / Previsional,Transferencia / Webpay,115000,Equipo Retención A
+POL-101332,Individual Vida,Transferencia / Webpay,78000,Equipo Retención B
+POL-101333,Pyme Colectivo,Débito Automático (PAT),78000,Equipo Retención B
+POL-101334,Pyme Colectivo,PAC Bancario,35000,Equipo Retención B
+POL-101335,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención A
+POL-101336,Individual Vida,Descuento por Planilla,35000,Equipo Retención B
+POL-101337,Salud Complementario,Débito Automático (PAT),35000,Cartera Digital
+POL-101338,Individual Vida,Descuento por Planilla,52000,Equipo Retención B
+POL-101339,Individual Vida,PAC Bancario,52000,Cartera Digital
+POL-101340,Individual Vida,PAC Bancario,35000,Canal Corporativo
+POL-101341,Salud Complementario,Débito Automático (PAT),78000,Canal Corporativo
+POL-101342,APV / Previsional,PAC Bancario,78000,Equipo Retención A
+POL-101343,APV / Previsional,Débito Automático (PAT),115000,Equipo Retención A
+POL-101344,APV / Previsional,Débito Automático (PAT),52000,Canal Corporativo
+POL-101345,Salud Complementario,PAC Bancario,35000,Equipo Retención B
+POL-101346,Individual Vida,Descuento por Planilla,52000,Equipo Retención B
+POL-101347,Individual Vida,PAC Bancario,290000,Equipo Retención B
+POL-101348,Pyme Colectivo,Transferencia / Webpay,78000,Canal Corporativo
+POL-101349,Individual Vida,Débito Automático (PAT),115000,Cartera Digital
+POL-101350,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención A
+POL-101351,Salud Complementario,Débito Automático (PAT),78000,Cartera Digital
+POL-101352,Salud Complementario,PAC Bancario,35000,Canal Corporativo
+POL-101353,APV / Previsional,Descuento por Planilla,78000,Cartera Digital
+POL-101354,Salud Complementario,PAC Bancario,185000,Equipo Retención B
+POL-101355,APV / Previsional,Débito Automático (PAT),290000,Equipo Retención B
+POL-101356,Pyme Colectivo,Débito Automático (PAT),78000,Cartera Digital
+POL-101357,Salud Complementario,PAC Bancario,52000,Canal Corporativo
+POL-101358,Individual Vida,Débito Automático (PAT),185000,Cartera Digital
+POL-101359,Salud Complementario,Transferencia / Webpay,78000,Equipo Retención B
+POL-101360,Pyme Colectivo,Transferencia / Webpay,35000,Equipo Retención B
+POL-101361,Individual Vida,PAC Bancario,52000,Canal Corporativo
+POL-101362,Salud Complementario,Débito Automático (PAT),35000,Cartera Digital
+POL-101363,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-101364,APV / Previsional,Débito Automático (PAT),52000,Equipo Retención B
+POL-101365,Individual Vida,Débito Automático (PAT),78000,Cartera Digital
+POL-101366,APV / Previsional,Débito Automático (PAT),52000,Cartera Digital
+POL-101367,Pyme Colectivo,PAC Bancario,35000,Equipo Retención A
+POL-101368,Individual Vida,PAC Bancario,78000,Canal Corporativo
+POL-101369,Individual Vida,Débito Automático (PAT),115000,Canal Corporativo
+POL-101370,Pyme Colectivo,Débito Automático (PAT),78000,Cartera Digital
+POL-101371,Individual Vida,Débito Automático (PAT),52000,Canal Corporativo
+POL-101372,APV / Previsional,Débito Automático (PAT),185000,Equipo Retención B
+POL-101373,Salud Complementario,Transferencia / Webpay,185000,Cartera Digital
+POL-101374,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-101375,APV / Previsional,Débito Automático (PAT),35000,Cartera Digital
+POL-101376,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención A
+POL-101377,Salud Complementario,Transferencia / Webpay,115000,Canal Corporativo
+POL-101378,Individual Vida,PAC Bancario,290000,Equipo Retención A
+POL-101379,Salud Complementario,Débito Automático (PAT),185000,Equipo Retención B
+POL-101380,Individual Vida,PAC Bancario,78000,Canal Corporativo
+POL-101381,Individual Vida,Transferencia / Webpay,78000,Equipo Retención A
+POL-101382,Pyme Colectivo,Descuento por Planilla,35000,Cartera Digital
+POL-101383,Individual Vida,Débito Automático (PAT),35000,Equipo Retención A
+POL-101384,Salud Complementario,Transferencia / Webpay,52000,Cartera Digital
+POL-101385,Individual Vida,Descuento por Planilla,78000,Equipo Retención A
+POL-101386,APV / Previsional,Descuento por Planilla,78000,Equipo Retención A
+POL-101387,Individual Vida,PAC Bancario,115000,Equipo Retención A
+POL-101388,Pyme Colectivo,PAC Bancario,52000,Cartera Digital
+POL-101389,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención A
+POL-101390,Individual Vida,Transferencia / Webpay,35000,Canal Corporativo
+POL-101391,Individual Vida,PAC Bancario,52000,Canal Corporativo
+POL-101392,Individual Vida,PAC Bancario,115000,Canal Corporativo
+POL-101393,Salud Complementario,Débito Automático (PAT),78000,Cartera Digital
+POL-101394,Individual Vida,Transferencia / Webpay,290000,Cartera Digital
+POL-101395,APV / Previsional,Transferencia / Webpay,52000,Canal Corporativo
+POL-101396,Salud Complementario,Débito Automático (PAT),52000,Canal Corporativo
+POL-101397,Individual Vida,Transferencia / Webpay,52000,Canal Corporativo
+POL-101398,Salud Complementario,PAC Bancario,52000,Equipo Retención B
+POL-101399,APV / Previsional,Transferencia / Webpay,185000,Canal Corporativo
+POL-101400,Individual Vida,Débito Automático (PAT),78000,Equipo Retención A
+POL-101401,Individual Vida,Débito Automático (PAT),185000,Equipo Retención B
+POL-101402,Individual Vida,Descuento por Planilla,35000,Equipo Retención B
+POL-101403,APV / Previsional,Débito Automático (PAT),185000,Cartera Digital
+POL-101404,Salud Complementario,Transferencia / Webpay,35000,Equipo Retención A
+POL-101405,Salud Complementario,PAC Bancario,185000,Cartera Digital
+POL-101406,APV / Previsional,PAC Bancario,52000,Cartera Digital
+POL-101407,APV / Previsional,Débito Automático (PAT),52000,Equipo Retención A
+POL-101408,Salud Complementario,PAC Bancario,78000,Cartera Digital
+POL-101409,APV / Previsional,Débito Automático (PAT),185000,Equipo Retención A
+POL-101410,Individual Vida,Débito Automático (PAT),35000,Equipo Retención A
+POL-101411,Individual Vida,Débito Automático (PAT),52000,Cartera Digital
+POL-101412,Individual Vida,Débito Automático (PAT),185000,Canal Corporativo
+POL-101413,Individual Vida,Descuento por Planilla,52000,Cartera Digital
+POL-101414,Salud Complementario,Descuento por Planilla,35000,Equipo Retención B
+POL-101415,Pyme Colectivo,Débito Automático (PAT),52000,Cartera Digital
+POL-101416,Individual Vida,Transferencia / Webpay,52000,Equipo Retención A
+POL-101417,Individual Vida,Débito Automático (PAT),185000,Equipo Retención B
+POL-101418,Salud Complementario,PAC Bancario,115000,Equipo Retención A
+POL-101419,Pyme Colectivo,Transferencia / Webpay,78000,Canal Corporativo
+POL-101420,Individual Vida,Descuento por Planilla,290000,Canal Corporativo
+POL-101421,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-101422,Individual Vida,Transferencia / Webpay,35000,Canal Corporativo
+POL-101423,Individual Vida,Débito Automático (PAT),52000,Canal Corporativo
+POL-101424,Pyme Colectivo,Descuento por Planilla,52000,Cartera Digital
+POL-101425,Pyme Colectivo,Débito Automático (PAT),35000,Cartera Digital
+POL-101426,Individual Vida,PAC Bancario,185000,Canal Corporativo
+POL-101427,Pyme Colectivo,PAC Bancario,115000,Canal Corporativo
+POL-101428,Salud Complementario,PAC Bancario,52000,Cartera Digital
+POL-101429,APV / Previsional,Débito Automático (PAT),78000,Canal Corporativo
+POL-101430,Salud Complementario,Descuento por Planilla,115000,Canal Corporativo
+POL-101431,Salud Complementario,Débito Automático (PAT),185000,Equipo Retención A
+POL-101432,Salud Complementario,PAC Bancario,185000,Canal Corporativo
+POL-101433,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención B
+POL-101434,Individual Vida,Débito Automático (PAT),115000,Equipo Retención A
+POL-101435,Individual Vida,PAC Bancario,78000,Equipo Retención B
+POL-101436,Individual Vida,Débito Automático (PAT),78000,Canal Corporativo
+POL-101437,APV / Previsional,Débito Automático (PAT),35000,Cartera Digital
+POL-101438,Individual Vida,Débito Automático (PAT),35000,Equipo Retención A
+POL-101439,Salud Complementario,Débito Automático (PAT),78000,Cartera Digital
+POL-101440,Pyme Colectivo,Transferencia / Webpay,52000,Equipo Retención A
+POL-101441,Individual Vida,Transferencia / Webpay,35000,Cartera Digital
+POL-101442,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención A
+POL-101443,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención A
+POL-101444,APV / Previsional,Débito Automático (PAT),78000,Equipo Retención B
+POL-101445,Individual Vida,Débito Automático (PAT),78000,Cartera Digital
+POL-101446,Salud Complementario,PAC Bancario,290000,Equipo Retención B
+POL-101447,APV / Previsional,PAC Bancario,52000,Equipo Retención B
+POL-101448,Pyme Colectivo,Débito Automático (PAT),35000,Cartera Digital
+POL-101449,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención A
+POL-101450,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención B
+POL-101451,Salud Complementario,Transferencia / Webpay,290000,Cartera Digital
+POL-101452,APV / Previsional,Descuento por Planilla,52000,Equipo Retención A
+POL-101453,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-101454,Individual Vida,Débito Automático (PAT),185000,Equipo Retención B
+POL-101455,Pyme Colectivo,Transferencia / Webpay,35000,Equipo Retención B
+POL-101456,Salud Complementario,Descuento por Planilla,78000,Equipo Retención A
+POL-101457,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-101458,Individual Vida,Débito Automático (PAT),35000,Equipo Retención A
+POL-101459,Salud Complementario,Débito Automático (PAT),52000,Canal Corporativo
+POL-101460,Individual Vida,PAC Bancario,52000,Equipo Retención B
+POL-101461,Salud Complementario,Débito Automático (PAT),78000,Canal Corporativo
+POL-101462,Individual Vida,Débito Automático (PAT),185000,Cartera Digital
+POL-101463,Salud Complementario,PAC Bancario,52000,Equipo Retención B
+POL-101464,Pyme Colectivo,Débito Automático (PAT),115000,Cartera Digital
+POL-101465,Individual Vida,Transferencia / Webpay,35000,Cartera Digital
+POL-101466,Pyme Colectivo,Débito Automático (PAT),78000,Cartera Digital
+POL-101467,Salud Complementario,Débito Automático (PAT),35000,Canal Corporativo
+POL-101468,APV / Previsional,PAC Bancario,185000,Equipo Retención A
+POL-101469,APV / Previsional,Débito Automático (PAT),115000,Canal Corporativo
+POL-101470,Salud Complementario,Descuento por Planilla,78000,Canal Corporativo
+POL-101471,APV / Previsional,PAC Bancario,115000,Cartera Digital
+POL-101472,APV / Previsional,Débito Automático (PAT),78000,Equipo Retención B
+POL-101473,Salud Complementario,Transferencia / Webpay,290000,Equipo Retención A
+POL-101474,Individual Vida,Débito Automático (PAT),115000,Cartera Digital
+POL-101475,Salud Complementario,Descuento por Planilla,185000,Equipo Retención A
+POL-101476,APV / Previsional,Débito Automático (PAT),78000,Canal Corporativo
+POL-101477,APV / Previsional,PAC Bancario,35000,Equipo Retención A
+POL-101478,APV / Previsional,Débito Automático (PAT),78000,Equipo Retención A
+POL-101479,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención B
+POL-101480,APV / Previsional,Transferencia / Webpay,78000,Cartera Digital
+POL-101481,Individual Vida,Transferencia / Webpay,52000,Equipo Retención A
+POL-101482,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención A
+POL-101483,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-101484,Individual Vida,Transferencia / Webpay,35000,Canal Corporativo
+POL-101485,Individual Vida,Descuento por Planilla,52000,Equipo Retención A
+POL-101486,Individual Vida,Débito Automático (PAT),290000,Cartera Digital
+POL-101487,Salud Complementario,PAC Bancario,52000,Equipo Retención A
+POL-101488,Individual Vida,Débito Automático (PAT),52000,Equipo Retención A
+POL-101489,Salud Complementario,Transferencia / Webpay,115000,Equipo Retención B
+POL-101490,Individual Vida,Débito Automático (PAT),78000,Cartera Digital
+POL-101491,Individual Vida,Débito Automático (PAT),52000,Equipo Retención B
+POL-101492,Individual Vida,Transferencia / Webpay,52000,Cartera Digital
+POL-101493,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-101494,Salud Complementario,PAC Bancario,290000,Cartera Digital
+POL-101495,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención B
+POL-101496,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-101497,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención B
+POL-101498,Individual Vida,PAC Bancario,35000,Canal Corporativo
+POL-101499,APV / Previsional,Débito Automático (PAT),115000,Equipo Retención B
+POL-101500,Salud Complementario,PAC Bancario,35000,Canal Corporativo
+POL-101501,Salud Complementario,Transferencia / Webpay,35000,Canal Corporativo
+POL-101502,Individual Vida,Transferencia / Webpay,52000,Canal Corporativo
+POL-101503,Individual Vida,Débito Automático (PAT),35000,Equipo Retención A
+POL-101504,Individual Vida,Débito Automático (PAT),35000,Equipo Retención A
+POL-101505,Individual Vida,Débito Automático (PAT),115000,Equipo Retención A
+POL-101506,Salud Complementario,Débito Automático (PAT),115000,Canal Corporativo
+POL-101507,Salud Complementario,Débito Automático (PAT),185000,Canal Corporativo
+POL-101508,Salud Complementario,PAC Bancario,185000,Cartera Digital
+POL-101509,APV / Previsional,Débito Automático (PAT),78000,Canal Corporativo
+POL-101510,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención A
+POL-101511,APV / Previsional,Débito Automático (PAT),115000,Canal Corporativo
+POL-101512,Pyme Colectivo,PAC Bancario,115000,Canal Corporativo
+POL-101513,Individual Vida,Débito Automático (PAT),115000,Cartera Digital
+POL-101514,Individual Vida,PAC Bancario,78000,Canal Corporativo
+POL-101515,Individual Vida,Débito Automático (PAT),35000,Equipo Retención B
+POL-101516,Salud Complementario,Transferencia / Webpay,115000,Cartera Digital
+POL-101517,APV / Previsional,Transferencia / Webpay,115000,Canal Corporativo
+POL-101518,Individual Vida,Débito Automático (PAT),290000,Canal Corporativo
+POL-101519,Pyme Colectivo,Débito Automático (PAT),35000,Cartera Digital
+POL-101520,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-101521,Pyme Colectivo,Débito Automático (PAT),35000,Equipo Retención A
+POL-101522,Individual Vida,PAC Bancario,115000,Equipo Retención B
+POL-101523,Individual Vida,Transferencia / Webpay,35000,Equipo Retención B
+POL-101524,Salud Complementario,PAC Bancario,35000,Equipo Retención A
+POL-101525,Individual Vida,Transferencia / Webpay,290000,Canal Corporativo
+POL-101526,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-101527,Individual Vida,Débito Automático (PAT),115000,Equipo Retención B
+POL-101528,APV / Previsional,Transferencia / Webpay,52000,Canal Corporativo
+POL-101529,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención B
+POL-101530,Individual Vida,PAC Bancario,78000,Equipo Retención B
+POL-101531,Salud Complementario,Débito Automático (PAT),185000,Equipo Retención A
+POL-101532,APV / Previsional,Débito Automático (PAT),185000,Equipo Retención B
+POL-101533,Individual Vida,Descuento por Planilla,35000,Canal Corporativo
+POL-101534,Salud Complementario,Débito Automático (PAT),35000,Canal Corporativo
+POL-101535,Individual Vida,Descuento por Planilla,52000,Cartera Digital
+POL-101536,Individual Vida,Descuento por Planilla,78000,Canal Corporativo
+POL-101537,Salud Complementario,Transferencia / Webpay,185000,Cartera Digital
+POL-101538,Individual Vida,PAC Bancario,52000,Equipo Retención B
+POL-101539,Salud Complementario,PAC Bancario,78000,Canal Corporativo
+POL-101540,APV / Previsional,Transferencia / Webpay,35000,Equipo Retención A
+POL-101541,Individual Vida,Débito Automático (PAT),115000,Equipo Retención A
+POL-101542,Salud Complementario,PAC Bancario,290000,Equipo Retención A
+POL-101543,Individual Vida,PAC Bancario,52000,Equipo Retención B
+POL-101544,Pyme Colectivo,Débito Automático (PAT),52000,Equipo Retención B
+POL-101545,Salud Complementario,Débito Automático (PAT),35000,Cartera Digital
+POL-101546,APV / Previsional,Débito Automático (PAT),78000,Equipo Retención A
+POL-101547,Salud Complementario,PAC Bancario,78000,Cartera Digital
+POL-101548,Individual Vida,Transferencia / Webpay,35000,Cartera Digital
+POL-101549,Salud Complementario,Débito Automático (PAT),52000,Canal Corporativo
+POL-101550,Pyme Colectivo,Descuento por Planilla,52000,Canal Corporativo
+POL-101551,Salud Complementario,PAC Bancario,78000,Equipo Retención A
+POL-101552,APV / Previsional,Transferencia / Webpay,78000,Equipo Retención B
+POL-101553,APV / Previsional,PAC Bancario,35000,Canal Corporativo
+POL-101554,Individual Vida,Transferencia / Webpay,115000,Equipo Retención B
+POL-101555,Individual Vida,Débito Automático (PAT),115000,Cartera Digital
+POL-101556,Salud Complementario,Transferencia / Webpay,52000,Cartera Digital
+POL-101557,Salud Complementario,Débito Automático (PAT),35000,Cartera Digital
+POL-101558,APV / Previsional,Transferencia / Webpay,115000,Cartera Digital
+POL-101559,Pyme Colectivo,Descuento por Planilla,290000,Equipo Retención A
+POL-101560,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-101561,Individual Vida,Débito Automático (PAT),52000,Canal Corporativo
+POL-101562,APV / Previsional,Transferencia / Webpay,35000,Cartera Digital
+POL-101563,Individual Vida,Débito Automático (PAT),78000,Equipo Retención B
+POL-101564,APV / Previsional,Transferencia / Webpay,35000,Canal Corporativo
+POL-101565,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-101566,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención B
+POL-101567,Individual Vida,Descuento por Planilla,78000,Equipo Retención A
+POL-101568,Salud Complementario,PAC Bancario,52000,Equipo Retención A
+POL-101569,Salud Complementario,Transferencia / Webpay,52000,Equipo Retención B
+POL-101570,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención B
+POL-101571,Individual Vida,PAC Bancario,35000,Cartera Digital
+POL-101572,APV / Previsional,PAC Bancario,35000,Canal Corporativo
+POL-101573,APV / Previsional,PAC Bancario,185000,Cartera Digital
+POL-101574,Individual Vida,PAC Bancario,35000,Equipo Retención A
+POL-101575,Individual Vida,PAC Bancario,115000,Equipo Retención A
+POL-101576,Individual Vida,Débito Automático (PAT),185000,Cartera Digital
+POL-101577,Salud Complementario,Débito Automático (PAT),52000,Canal Corporativo
+POL-101578,Salud Complementario,Transferencia / Webpay,52000,Equipo Retención B
+POL-101579,Salud Complementario,Débito Automático (PAT),78000,Cartera Digital
+POL-101580,Individual Vida,PAC Bancario,185000,Equipo Retención A
+POL-101581,Individual Vida,Débito Automático (PAT),185000,Canal Corporativo
+POL-101582,Salud Complementario,PAC Bancario,115000,Equipo Retención A
+POL-101583,Salud Complementario,Transferencia / Webpay,35000,Canal Corporativo
+POL-101584,Pyme Colectivo,Débito Automático (PAT),78000,Canal Corporativo
+POL-101585,Individual Vida,Débito Automático (PAT),52000,Canal Corporativo
+POL-101586,Salud Complementario,Débito Automático (PAT),52000,Cartera Digital
+POL-101587,Salud Complementario,PAC Bancario,35000,Cartera Digital
+POL-101588,Salud Complementario,Transferencia / Webpay,35000,Cartera Digital
+POL-101589,APV / Previsional,Débito Automático (PAT),115000,Canal Corporativo
+POL-101590,Salud Complementario,Transferencia / Webpay,52000,Canal Corporativo
+POL-101591,Pyme Colectivo,Débito Automático (PAT),52000,Equipo Retención A
+POL-101592,Individual Vida,PAC Bancario,52000,Equipo Retención B
+POL-101593,Individual Vida,Descuento por Planilla,185000,Cartera Digital
+POL-101594,APV / Previsional,Débito Automático (PAT),115000,Canal Corporativo
+POL-101595,Salud Complementario,PAC Bancario,52000,Equipo Retención A
+POL-101596,Individual Vida,Débito Automático (PAT),35000,Equipo Retención A
+POL-101597,Individual Vida,Débito Automático (PAT),52000,Equipo Retención A
+POL-101598,Individual Vida,Débito Automático (PAT),185000,Cartera Digital
+POL-101599,APV / Previsional,Débito Automático (PAT),78000,Cartera Digital
+POL-101600,Individual Vida,PAC Bancario,78000,Equipo Retención B
+POL-101601,Individual Vida,Débito Automático (PAT),78000,Equipo Retención A
+POL-101602,Individual Vida,PAC Bancario,52000,Cartera Digital
+POL-101603,Individual Vida,Débito Automático (PAT),115000,Equipo Retención A
+POL-101604,Individual Vida,Débito Automático (PAT),78000,Canal Corporativo
+POL-101605,Salud Complementario,PAC Bancario,35000,Equipo Retención A
+POL-101606,Individual Vida,Descuento por Planilla,35000,Equipo Retención B
+POL-101607,APV / Previsional,Débito Automático (PAT),78000,Cartera Digital
+POL-101608,Individual Vida,Transferencia / Webpay,185000,Canal Corporativo
+POL-101609,Salud Complementario,PAC Bancario,52000,Cartera Digital
+POL-101610,APV / Previsional,PAC Bancario,185000,Canal Corporativo
+POL-101611,Salud Complementario,PAC Bancario,115000,Equipo Retención A
+POL-101612,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención A
+POL-101613,Individual Vida,Débito Automático (PAT),35000,Equipo Retención B
+POL-101614,Individual Vida,PAC Bancario,35000,Equipo Retención B
+POL-101615,Salud Complementario,Débito Automático (PAT),115000,Canal Corporativo
+POL-101616,Pyme Colectivo,Descuento por Planilla,35000,Equipo Retención B
+POL-101617,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-101618,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención B
+POL-101619,APV / Previsional,Transferencia / Webpay,115000,Equipo Retención B
+POL-101620,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención A
+POL-101621,Individual Vida,PAC Bancario,52000,Equipo Retención B
+POL-101622,Salud Complementario,PAC Bancario,52000,Equipo Retención A
+POL-101623,Pyme Colectivo,Descuento por Planilla,78000,Equipo Retención A
+POL-101624,Individual Vida,Transferencia / Webpay,115000,Cartera Digital
+POL-101625,Salud Complementario,PAC Bancario,35000,Equipo Retención A
+POL-101626,Individual Vida,PAC Bancario,115000,Equipo Retención A
+POL-101627,Salud Complementario,Descuento por Planilla,78000,Equipo Retención B
+POL-101628,Individual Vida,Débito Automático (PAT),78000,Equipo Retención A
+POL-101629,Salud Complementario,Débito Automático (PAT),78000,Canal Corporativo
+POL-101630,APV / Previsional,Débito Automático (PAT),52000,Equipo Retención B
+POL-101631,Individual Vida,Débito Automático (PAT),35000,Equipo Retención B
+POL-101632,Salud Complementario,PAC Bancario,78000,Equipo Retención B
+POL-101633,APV / Previsional,PAC Bancario,78000,Cartera Digital
+POL-101634,Pyme Colectivo,PAC Bancario,78000,Equipo Retención B
+POL-101635,Individual Vida,Débito Automático (PAT),52000,Equipo Retención A
+POL-101636,Individual Vida,Transferencia / Webpay,185000,Canal Corporativo
+POL-101637,Individual Vida,Débito Automático (PAT),78000,Equipo Retención B
+POL-101638,Pyme Colectivo,PAC Bancario,35000,Equipo Retención B
+POL-101639,Pyme Colectivo,PAC Bancario,52000,Canal Corporativo
+POL-101640,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención B
+POL-101641,APV / Previsional,Débito Automático (PAT),115000,Cartera Digital
+POL-101642,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención A
+POL-101643,Salud Complementario,Transferencia / Webpay,185000,Canal Corporativo
+POL-101644,Individual Vida,Descuento por Planilla,52000,Canal Corporativo
+POL-101645,APV / Previsional,PAC Bancario,52000,Cartera Digital
+POL-101646,Individual Vida,Débito Automático (PAT),185000,Equipo Retención A
+POL-101647,APV / Previsional,Débito Automático (PAT),185000,Cartera Digital
+POL-101648,APV / Previsional,Transferencia / Webpay,78000,Equipo Retención A
+POL-101649,APV / Previsional,Transferencia / Webpay,185000,Cartera Digital
+POL-101650,Individual Vida,Débito Automático (PAT),35000,Equipo Retención B
+POL-101651,Individual Vida,Débito Automático (PAT),185000,Cartera Digital
+POL-101652,Individual Vida,Transferencia / Webpay,52000,Canal Corporativo
+POL-101653,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-101654,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-101655,Pyme Colectivo,Débito Automático (PAT),52000,Cartera Digital
+POL-101656,Salud Complementario,PAC Bancario,52000,Canal Corporativo
+POL-101657,Individual Vida,Transferencia / Webpay,52000,Canal Corporativo
+POL-101658,Individual Vida,Descuento por Planilla,35000,Equipo Retención B
+POL-101659,Salud Complementario,PAC Bancario,52000,Equipo Retención B
+POL-101660,Salud Complementario,PAC Bancario,78000,Equipo Retención A
+POL-101661,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención A
+POL-101662,Pyme Colectivo,PAC Bancario,52000,Equipo Retención A
+POL-101663,Salud Complementario,Débito Automático (PAT),115000,Cartera Digital
+POL-101664,Pyme Colectivo,PAC Bancario,185000,Equipo Retención A
+POL-101665,APV / Previsional,Débito Automático (PAT),115000,Cartera Digital
+POL-101666,Individual Vida,Débito Automático (PAT),52000,Cartera Digital
+POL-101667,Pyme Colectivo,Débito Automático (PAT),115000,Equipo Retención A
+POL-101668,Individual Vida,Débito Automático (PAT),35000,Equipo Retención A
+POL-101669,APV / Previsional,Débito Automático (PAT),35000,Cartera Digital
+POL-101670,Individual Vida,Débito Automático (PAT),52000,Equipo Retención B
+POL-101671,APV / Previsional,Descuento por Planilla,115000,Canal Corporativo
+POL-101672,APV / Previsional,Débito Automático (PAT),35000,Canal Corporativo
+POL-101673,APV / Previsional,PAC Bancario,35000,Canal Corporativo
+POL-101674,APV / Previsional,Transferencia / Webpay,35000,Equipo Retención B
+POL-101675,Individual Vida,Descuento por Planilla,185000,Cartera Digital
+POL-101676,Individual Vida,PAC Bancario,78000,Equipo Retención A
+POL-101677,Salud Complementario,Transferencia / Webpay,52000,Cartera Digital
+POL-101678,Individual Vida,Débito Automático (PAT),78000,Cartera Digital
+POL-101679,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención A
+POL-101680,Individual Vida,Débito Automático (PAT),78000,Equipo Retención B
+POL-101681,Pyme Colectivo,PAC Bancario,35000,Canal Corporativo
+POL-101682,Salud Complementario,PAC Bancario,185000,Canal Corporativo
+POL-101683,APV / Previsional,Débito Automático (PAT),52000,Cartera Digital
+POL-101684,Individual Vida,Débito Automático (PAT),78000,Equipo Retención B
+POL-101685,APV / Previsional,PAC Bancario,35000,Canal Corporativo
+POL-101686,Pyme Colectivo,Débito Automático (PAT),52000,Equipo Retención B
+POL-101687,Salud Complementario,PAC Bancario,52000,Equipo Retención A
+POL-101688,Salud Complementario,PAC Bancario,78000,Cartera Digital
+POL-101689,APV / Previsional,Transferencia / Webpay,35000,Cartera Digital
+POL-101690,Individual Vida,Transferencia / Webpay,115000,Equipo Retención B
+POL-101691,Salud Complementario,Transferencia / Webpay,35000,Canal Corporativo
+POL-101692,Individual Vida,PAC Bancario,78000,Equipo Retención B
+POL-101693,Individual Vida,Transferencia / Webpay,115000,Equipo Retención A
+POL-101694,Individual Vida,PAC Bancario,78000,Canal Corporativo
+POL-101695,Individual Vida,Débito Automático (PAT),115000,Canal Corporativo
+POL-101696,Individual Vida,Débito Automático (PAT),78000,Equipo Retención B
+POL-101697,Individual Vida,Débito Automático (PAT),52000,Equipo Retención A
+POL-101698,Pyme Colectivo,Débito Automático (PAT),115000,Canal Corporativo
+POL-101699,Salud Complementario,PAC Bancario,52000,Cartera Digital
+POL-101700,Pyme Colectivo,Transferencia / Webpay,78000,Equipo Retención A
+POL-101701,Salud Complementario,Débito Automático (PAT),115000,Canal Corporativo
+POL-101702,Individual Vida,Débito Automático (PAT),52000,Equipo Retención B
+POL-101703,Salud Complementario,Descuento por Planilla,52000,Canal Corporativo
+POL-101704,Salud Complementario,Débito Automático (PAT),52000,Cartera Digital
+POL-101705,Individual Vida,PAC Bancario,115000,Equipo Retención A
+POL-101706,Salud Complementario,PAC Bancario,185000,Canal Corporativo
+POL-101707,Individual Vida,PAC Bancario,78000,Cartera Digital
+POL-101708,Salud Complementario,Débito Automático (PAT),78000,Canal Corporativo
+POL-101709,Salud Complementario,Débito Automático (PAT),185000,Canal Corporativo
+POL-101710,Individual Vida,Débito Automático (PAT),35000,Equipo Retención A
+POL-101711,Individual Vida,PAC Bancario,35000,Equipo Retención B
+POL-101712,APV / Previsional,PAC Bancario,115000,Equipo Retención B
+POL-101713,Salud Complementario,Débito Automático (PAT),115000,Cartera Digital
+POL-101714,Individual Vida,PAC Bancario,185000,Cartera Digital
+POL-101715,Pyme Colectivo,Transferencia / Webpay,52000,Cartera Digital
+POL-101716,Individual Vida,Débito Automático (PAT),35000,Equipo Retención A
+POL-101717,Salud Complementario,PAC Bancario,52000,Equipo Retención B
+POL-101718,Pyme Colectivo,PAC Bancario,35000,Cartera Digital
+POL-101719,Individual Vida,Débito Automático (PAT),52000,Cartera Digital
+POL-101720,Individual Vida,Débito Automático (PAT),115000,Canal Corporativo
+POL-101721,Individual Vida,PAC Bancario,35000,Canal Corporativo
+POL-101722,Individual Vida,Transferencia / Webpay,115000,Cartera Digital
+POL-101723,Individual Vida,Transferencia / Webpay,52000,Canal Corporativo
+POL-101724,Salud Complementario,PAC Bancario,78000,Canal Corporativo
+POL-101725,Individual Vida,Transferencia / Webpay,35000,Canal Corporativo
+POL-101726,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención A
+POL-101727,Pyme Colectivo,PAC Bancario,35000,Cartera Digital
+POL-101728,APV / Previsional,PAC Bancario,290000,Cartera Digital
+POL-101729,Salud Complementario,Débito Automático (PAT),115000,Canal Corporativo
+POL-101730,Individual Vida,Transferencia / Webpay,52000,Equipo Retención A
+POL-101731,Salud Complementario,PAC Bancario,35000,Canal Corporativo
+POL-101732,Salud Complementario,Débito Automático (PAT),185000,Equipo Retención A
+POL-101733,Salud Complementario,Descuento por Planilla,52000,Cartera Digital
+POL-101734,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-101735,APV / Previsional,Débito Automático (PAT),78000,Cartera Digital
+POL-101736,Salud Complementario,Débito Automático (PAT),185000,Equipo Retención A
+POL-101737,Individual Vida,Transferencia / Webpay,35000,Equipo Retención B
+POL-101738,Individual Vida,Transferencia / Webpay,35000,Equipo Retención A
+POL-101739,Salud Complementario,Débito Automático (PAT),185000,Equipo Retención B
+POL-101740,APV / Previsional,PAC Bancario,35000,Cartera Digital
+POL-101741,APV / Previsional,Débito Automático (PAT),35000,Cartera Digital
+POL-101742,APV / Previsional,Transferencia / Webpay,78000,Canal Corporativo
+POL-101743,Individual Vida,PAC Bancario,185000,Equipo Retención B
+POL-101744,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención A
+POL-101745,Salud Complementario,Descuento por Planilla,290000,Cartera Digital
+POL-101746,Individual Vida,Débito Automático (PAT),78000,Equipo Retención B
+POL-101747,Individual Vida,Débito Automático (PAT),35000,Equipo Retención A
+POL-101748,APV / Previsional,PAC Bancario,290000,Equipo Retención B
+POL-101749,Individual Vida,Descuento por Planilla,52000,Equipo Retención A
+POL-101750,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención A
+POL-101751,Individual Vida,Débito Automático (PAT),78000,Equipo Retención A
+POL-101752,Individual Vida,Débito Automático (PAT),52000,Equipo Retención A
+POL-101753,Individual Vida,PAC Bancario,35000,Equipo Retención B
+POL-101754,Pyme Colectivo,Débito Automático (PAT),35000,Equipo Retención B
+POL-101755,APV / Previsional,PAC Bancario,52000,Canal Corporativo
+POL-101756,Pyme Colectivo,Descuento por Planilla,115000,Equipo Retención B
+POL-101757,Salud Complementario,PAC Bancario,78000,Equipo Retención B
+POL-101758,Individual Vida,Débito Automático (PAT),290000,Canal Corporativo
+POL-101759,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-101760,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención A
+POL-101761,APV / Previsional,Transferencia / Webpay,35000,Cartera Digital
+POL-101762,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-101763,Salud Complementario,Débito Automático (PAT),52000,Canal Corporativo
+POL-101764,Individual Vida,PAC Bancario,115000,Equipo Retención B
+POL-101765,Individual Vida,Débito Automático (PAT),185000,Equipo Retención B
+POL-101766,APV / Previsional,PAC Bancario,290000,Canal Corporativo
+POL-101767,Salud Complementario,Débito Automático (PAT),35000,Cartera Digital
+POL-101768,Individual Vida,Transferencia / Webpay,185000,Equipo Retención A
+POL-101769,Individual Vida,Descuento por Planilla,52000,Equipo Retención B
+POL-101770,Salud Complementario,PAC Bancario,35000,Canal Corporativo
+POL-101771,APV / Previsional,Descuento por Planilla,185000,Equipo Retención A
+POL-101772,APV / Previsional,Débito Automático (PAT),78000,Canal Corporativo
+POL-101773,Pyme Colectivo,PAC Bancario,35000,Canal Corporativo
+POL-101774,APV / Previsional,PAC Bancario,52000,Canal Corporativo
+POL-101775,Individual Vida,PAC Bancario,52000,Cartera Digital
+POL-101776,Salud Complementario,Débito Automático (PAT),115000,Cartera Digital
+POL-101777,Salud Complementario,Débito Automático (PAT),52000,Canal Corporativo
+POL-101778,Individual Vida,Débito Automático (PAT),290000,Equipo Retención B
+POL-101779,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención A
+POL-101780,Individual Vida,Débito Automático (PAT),52000,Equipo Retención B
+POL-101781,Pyme Colectivo,Transferencia / Webpay,52000,Cartera Digital
+POL-101782,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención A
+POL-101783,Salud Complementario,Débito Automático (PAT),52000,Canal Corporativo
+POL-101784,Salud Complementario,PAC Bancario,115000,Equipo Retención B
+POL-101785,APV / Previsional,PAC Bancario,185000,Equipo Retención B
+POL-101786,Salud Complementario,Transferencia / Webpay,185000,Canal Corporativo
+POL-101787,Salud Complementario,PAC Bancario,115000,Equipo Retención B
+POL-101788,Individual Vida,Débito Automático (PAT),185000,Cartera Digital
+POL-101789,Salud Complementario,Transferencia / Webpay,78000,Canal Corporativo
+POL-101790,Individual Vida,PAC Bancario,115000,Equipo Retención B
+POL-101791,APV / Previsional,Débito Automático (PAT),52000,Canal Corporativo
+POL-101792,Salud Complementario,PAC Bancario,52000,Equipo Retención A
+POL-101793,Salud Complementario,Descuento por Planilla,52000,Canal Corporativo
+POL-101794,Individual Vida,Débito Automático (PAT),52000,Equipo Retención B
+POL-101795,Individual Vida,Débito Automático (PAT),52000,Cartera Digital
+POL-101796,APV / Previsional,Débito Automático (PAT),290000,Canal Corporativo
+POL-101797,Individual Vida,Débito Automático (PAT),52000,Canal Corporativo
+POL-101798,Individual Vida,Débito Automático (PAT),35000,Equipo Retención B
+POL-101799,Individual Vida,PAC Bancario,78000,Cartera Digital
+POL-101800,Pyme Colectivo,Débito Automático (PAT),35000,Cartera Digital
+POL-101801,APV / Previsional,Descuento por Planilla,35000,Equipo Retención A
+POL-101802,Individual Vida,Transferencia / Webpay,35000,Equipo Retención A
+POL-101803,Individual Vida,PAC Bancario,52000,Equipo Retención B
+POL-101804,Individual Vida,Transferencia / Webpay,52000,Cartera Digital
+POL-101805,APV / Previsional,Débito Automático (PAT),115000,Cartera Digital
+POL-101806,Salud Complementario,PAC Bancario,115000,Equipo Retención A
+POL-101807,Individual Vida,PAC Bancario,52000,Equipo Retención A
+POL-101808,Individual Vida,Transferencia / Webpay,52000,Equipo Retención B
+POL-101809,Individual Vida,Transferencia / Webpay,52000,Cartera Digital
+POL-101810,Salud Complementario,Débito Automático (PAT),115000,Canal Corporativo
+POL-101811,APV / Previsional,Descuento por Planilla,35000,Equipo Retención A
+POL-101812,Individual Vida,Débito Automático (PAT),35000,Equipo Retención B
+POL-101813,Individual Vida,Transferencia / Webpay,115000,Cartera Digital
+POL-101814,Individual Vida,Descuento por Planilla,52000,Cartera Digital
+POL-101815,Pyme Colectivo,Débito Automático (PAT),35000,Equipo Retención A
+POL-101816,Individual Vida,Transferencia / Webpay,35000,Equipo Retención B
+POL-101817,APV / Previsional,Débito Automático (PAT),185000,Canal Corporativo
+POL-101818,Salud Complementario,Débito Automático (PAT),185000,Equipo Retención A
+POL-101819,Individual Vida,PAC Bancario,115000,Equipo Retención B
+POL-101820,Individual Vida,PAC Bancario,52000,Cartera Digital
+POL-101821,Individual Vida,Descuento por Planilla,78000,Canal Corporativo
+POL-101822,Salud Complementario,PAC Bancario,290000,Equipo Retención B
+POL-101823,APV / Previsional,PAC Bancario,290000,Canal Corporativo
+POL-101824,Salud Complementario,Transferencia / Webpay,35000,Equipo Retención B
+POL-101825,Salud Complementario,Descuento por Planilla,115000,Equipo Retención B
+POL-101826,Individual Vida,Débito Automático (PAT),35000,Equipo Retención B
+POL-101827,Pyme Colectivo,Descuento por Planilla,35000,Equipo Retención B
+POL-101828,APV / Previsional,Débito Automático (PAT),78000,Canal Corporativo
+POL-101829,Individual Vida,Transferencia / Webpay,52000,Equipo Retención A
+POL-101830,Pyme Colectivo,Débito Automático (PAT),185000,Canal Corporativo
+POL-101831,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención B
+POL-101832,Salud Complementario,Débito Automático (PAT),78000,Canal Corporativo
+POL-101833,APV / Previsional,PAC Bancario,185000,Canal Corporativo
+POL-101834,APV / Previsional,Débito Automático (PAT),185000,Canal Corporativo
+POL-101835,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención B
+POL-101836,Individual Vida,PAC Bancario,52000,Canal Corporativo
+POL-101837,Individual Vida,Descuento por Planilla,78000,Cartera Digital
+POL-101838,Pyme Colectivo,Débito Automático (PAT),35000,Equipo Retención B
+POL-101839,Individual Vida,Débito Automático (PAT),290000,Canal Corporativo
+POL-101840,Individual Vida,Débito Automático (PAT),185000,Cartera Digital
+POL-101841,Salud Complementario,Débito Automático (PAT),35000,Canal Corporativo
+POL-101842,Salud Complementario,Transferencia / Webpay,35000,Equipo Retención A
+POL-101843,Salud Complementario,Transferencia / Webpay,35000,Canal Corporativo
+POL-101844,Pyme Colectivo,PAC Bancario,185000,Canal Corporativo
+POL-101845,Individual Vida,Débito Automático (PAT),35000,Equipo Retención A
+POL-101846,Individual Vida,Transferencia / Webpay,52000,Equipo Retención B
+POL-101847,Individual Vida,PAC Bancario,52000,Equipo Retención A
+POL-101848,APV / Previsional,Transferencia / Webpay,78000,Equipo Retención B
+POL-101849,Salud Complementario,PAC Bancario,35000,Equipo Retención A
+POL-101850,Individual Vida,Transferencia / Webpay,35000,Canal Corporativo
+POL-101851,APV / Previsional,PAC Bancario,185000,Canal Corporativo
+POL-101852,APV / Previsional,Débito Automático (PAT),185000,Equipo Retención B
+POL-101853,APV / Previsional,Descuento por Planilla,115000,Equipo Retención B
+POL-101854,Pyme Colectivo,PAC Bancario,35000,Cartera Digital
+POL-101855,Individual Vida,PAC Bancario,52000,Cartera Digital
+POL-101856,APV / Previsional,Débito Automático (PAT),78000,Canal Corporativo
+POL-101857,Salud Complementario,PAC Bancario,52000,Canal Corporativo
+POL-101858,APV / Previsional,PAC Bancario,185000,Cartera Digital
+POL-101859,APV / Previsional,Débito Automático (PAT),78000,Cartera Digital
+POL-101860,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención B
+POL-101861,Salud Complementario,PAC Bancario,185000,Equipo Retención A
+POL-101862,Individual Vida,Transferencia / Webpay,290000,Equipo Retención B
+POL-101863,Salud Complementario,PAC Bancario,35000,Cartera Digital
+POL-101864,Pyme Colectivo,Débito Automático (PAT),78000,Canal Corporativo
+POL-101865,Pyme Colectivo,PAC Bancario,52000,Cartera Digital
+POL-101866,Individual Vida,Débito Automático (PAT),52000,Canal Corporativo
+POL-101867,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-101868,Individual Vida,Débito Automático (PAT),78000,Canal Corporativo
+POL-101869,APV / Previsional,Débito Automático (PAT),290000,Canal Corporativo
+POL-101870,APV / Previsional,Débito Automático (PAT),78000,Equipo Retención A
+POL-101871,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-101872,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención B
+POL-101873,APV / Previsional,Débito Automático (PAT),52000,Canal Corporativo
+POL-101874,APV / Previsional,PAC Bancario,185000,Canal Corporativo
+POL-101875,Salud Complementario,PAC Bancario,52000,Equipo Retención B
+POL-101876,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención B
+POL-101877,Salud Complementario,Transferencia / Webpay,35000,Canal Corporativo
+POL-101878,Individual Vida,Débito Automático (PAT),115000,Equipo Retención B
+POL-101879,Salud Complementario,PAC Bancario,52000,Equipo Retención B
+POL-101880,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención A
+POL-101881,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención B
+POL-101882,Salud Complementario,PAC Bancario,52000,Cartera Digital
+POL-101883,APV / Previsional,PAC Bancario,52000,Cartera Digital
+POL-101884,Individual Vida,Transferencia / Webpay,185000,Cartera Digital
+POL-101885,Salud Complementario,PAC Bancario,185000,Canal Corporativo
+POL-101886,Individual Vida,Descuento por Planilla,35000,Cartera Digital
+POL-101887,Individual Vida,Débito Automático (PAT),52000,Equipo Retención A
+POL-101888,APV / Previsional,Débito Automático (PAT),35000,Cartera Digital
+POL-101889,Pyme Colectivo,Débito Automático (PAT),78000,Canal Corporativo
+POL-101890,Individual Vida,Débito Automático (PAT),52000,Equipo Retención A
+POL-101891,Salud Complementario,PAC Bancario,185000,Cartera Digital
+POL-101892,APV / Previsional,PAC Bancario,185000,Equipo Retención A
+POL-101893,Individual Vida,Débito Automático (PAT),52000,Equipo Retención A
+POL-101894,Salud Complementario,Descuento por Planilla,52000,Canal Corporativo
+POL-101895,APV / Previsional,Transferencia / Webpay,185000,Canal Corporativo
+POL-101896,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención A
+POL-101897,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-101898,Individual Vida,Débito Automático (PAT),52000,Canal Corporativo
+POL-101899,APV / Previsional,Débito Automático (PAT),52000,Equipo Retención A
+POL-101900,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención B
+POL-101901,Individual Vida,PAC Bancario,35000,Equipo Retención B
+POL-101902,APV / Previsional,Débito Automático (PAT),35000,Canal Corporativo
+POL-101903,Individual Vida,Débito Automático (PAT),78000,Cartera Digital
+POL-101904,APV / Previsional,Descuento por Planilla,52000,Equipo Retención B
+POL-101905,Individual Vida,PAC Bancario,35000,Equipo Retención B
+POL-101906,Pyme Colectivo,Descuento por Planilla,35000,Equipo Retención B
+POL-101907,Individual Vida,Débito Automático (PAT),115000,Cartera Digital
+POL-101908,Individual Vida,Débito Automático (PAT),185000,Cartera Digital
+POL-101909,Individual Vida,PAC Bancario,52000,Canal Corporativo
+POL-101910,Individual Vida,Débito Automático (PAT),52000,Canal Corporativo
+POL-101911,APV / Previsional,Débito Automático (PAT),290000,Equipo Retención B
+POL-101912,Pyme Colectivo,PAC Bancario,35000,Cartera Digital
+POL-101913,Individual Vida,PAC Bancario,35000,Equipo Retención A
+POL-101914,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-101915,APV / Previsional,PAC Bancario,35000,Canal Corporativo
+POL-101916,APV / Previsional,Débito Automático (PAT),52000,Cartera Digital
+POL-101917,Salud Complementario,Débito Automático (PAT),185000,Canal Corporativo
+POL-101918,Individual Vida,Débito Automático (PAT),78000,Canal Corporativo
+POL-101919,Salud Complementario,Débito Automático (PAT),52000,Cartera Digital
+POL-101920,Salud Complementario,Débito Automático (PAT),185000,Equipo Retención B
+POL-101921,Individual Vida,Descuento por Planilla,35000,Cartera Digital
+POL-101922,Salud Complementario,PAC Bancario,35000,Equipo Retención B
+POL-101923,Individual Vida,Transferencia / Webpay,78000,Canal Corporativo
+POL-101924,APV / Previsional,Débito Automático (PAT),78000,Cartera Digital
+POL-101925,Individual Vida,Débito Automático (PAT),35000,Equipo Retención A
+POL-101926,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-101927,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención A
+POL-101928,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención B
+POL-101929,Individual Vida,Transferencia / Webpay,78000,Cartera Digital
+POL-101930,Salud Complementario,PAC Bancario,52000,Equipo Retención A
+POL-101931,Salud Complementario,PAC Bancario,35000,Cartera Digital
+POL-101932,Salud Complementario,PAC Bancario,52000,Equipo Retención B
+POL-101933,Salud Complementario,Descuento por Planilla,35000,Equipo Retención B
+POL-101934,Salud Complementario,Débito Automático (PAT),185000,Equipo Retención B
+POL-101935,APV / Previsional,Débito Automático (PAT),52000,Equipo Retención B
+POL-101936,Individual Vida,Débito Automático (PAT),52000,Canal Corporativo
+POL-101937,APV / Previsional,Transferencia / Webpay,115000,Equipo Retención B
+POL-101938,Salud Complementario,Descuento por Planilla,52000,Equipo Retención A
+POL-101939,Individual Vida,Débito Automático (PAT),52000,Equipo Retención B
+POL-101940,Individual Vida,Transferencia / Webpay,115000,Cartera Digital
+POL-101941,Individual Vida,Transferencia / Webpay,185000,Canal Corporativo
+POL-101942,APV / Previsional,Débito Automático (PAT),78000,Equipo Retención A
+POL-101943,APV / Previsional,Débito Automático (PAT),35000,Canal Corporativo
+POL-101944,APV / Previsional,Débito Automático (PAT),78000,Canal Corporativo
+POL-101945,Salud Complementario,Descuento por Planilla,115000,Canal Corporativo
+POL-101946,Salud Complementario,Débito Automático (PAT),35000,Cartera Digital
+POL-101947,Individual Vida,Transferencia / Webpay,35000,Canal Corporativo
+POL-101948,Individual Vida,Débito Automático (PAT),185000,Canal Corporativo
+POL-101949,Salud Complementario,Transferencia / Webpay,35000,Equipo Retención B
+POL-101950,Individual Vida,Débito Automático (PAT),115000,Cartera Digital
+POL-101951,Individual Vida,PAC Bancario,52000,Equipo Retención A
+POL-101952,Salud Complementario,Transferencia / Webpay,52000,Equipo Retención A
+POL-101953,APV / Previsional,Transferencia / Webpay,35000,Equipo Retención A
+POL-101954,Pyme Colectivo,Transferencia / Webpay,115000,Cartera Digital
+POL-101955,Pyme Colectivo,Débito Automático (PAT),52000,Equipo Retención A
+POL-101956,Salud Complementario,PAC Bancario,78000,Cartera Digital
+POL-101957,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención B
+POL-101958,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención B
+POL-101959,APV / Previsional,PAC Bancario,290000,Cartera Digital
+POL-101960,Individual Vida,Débito Automático (PAT),78000,Equipo Retención A
+POL-101961,Salud Complementario,PAC Bancario,52000,Cartera Digital
+POL-101962,APV / Previsional,Descuento por Planilla,290000,Cartera Digital
+POL-101963,Individual Vida,Débito Automático (PAT),78000,Canal Corporativo
+POL-101964,Salud Complementario,PAC Bancario,52000,Cartera Digital
+POL-101965,Salud Complementario,Débito Automático (PAT),35000,Canal Corporativo
+POL-101966,Individual Vida,Débito Automático (PAT),115000,Equipo Retención B
+POL-101967,Individual Vida,Débito Automático (PAT),52000,Canal Corporativo
+POL-101968,Individual Vida,Descuento por Planilla,78000,Cartera Digital
+POL-101969,Individual Vida,Transferencia / Webpay,52000,Equipo Retención B
+POL-101970,Individual Vida,Descuento por Planilla,35000,Canal Corporativo
+POL-101971,APV / Previsional,Descuento por Planilla,78000,Cartera Digital
+POL-101972,Individual Vida,Débito Automático (PAT),35000,Equipo Retención B
+POL-101973,Salud Complementario,Débito Automático (PAT),52000,Canal Corporativo
+POL-101974,Individual Vida,PAC Bancario,78000,Cartera Digital
+POL-101975,Pyme Colectivo,PAC Bancario,52000,Cartera Digital
+POL-101976,Individual Vida,Débito Automático (PAT),115000,Equipo Retención A
+POL-101977,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención A
+POL-101978,APV / Previsional,PAC Bancario,115000,Canal Corporativo
+POL-101979,APV / Previsional,PAC Bancario,35000,Canal Corporativo
+POL-101980,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-101981,APV / Previsional,PAC Bancario,78000,Cartera Digital
+POL-101982,Salud Complementario,PAC Bancario,185000,Canal Corporativo
+POL-101983,Salud Complementario,PAC Bancario,115000,Cartera Digital
+POL-101984,Individual Vida,Débito Automático (PAT),115000,Canal Corporativo
+POL-101985,Individual Vida,Transferencia / Webpay,52000,Cartera Digital
+POL-101986,APV / Previsional,Débito Automático (PAT),52000,Cartera Digital
+POL-101987,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención A
+POL-101988,Salud Complementario,Transferencia / Webpay,35000,Equipo Retención B
+POL-101989,APV / Previsional,PAC Bancario,35000,Cartera Digital
+POL-101990,APV / Previsional,Débito Automático (PAT),185000,Canal Corporativo
+POL-101991,Individual Vida,PAC Bancario,35000,Equipo Retención A
+POL-101992,Salud Complementario,PAC Bancario,35000,Canal Corporativo
+POL-101993,Individual Vida,Transferencia / Webpay,35000,Canal Corporativo
+POL-101994,APV / Previsional,Transferencia / Webpay,185000,Cartera Digital
+POL-101995,Salud Complementario,PAC Bancario,78000,Cartera Digital
+POL-101996,Pyme Colectivo,PAC Bancario,78000,Equipo Retención B
+POL-101997,Individual Vida,Débito Automático (PAT),185000,Cartera Digital
+POL-101998,Individual Vida,Débito Automático (PAT),52000,Cartera Digital
+POL-101999,Individual Vida,Débito Automático (PAT),78000,Equipo Retención B
+POL-102000,Individual Vida,PAC Bancario,35000,Canal Corporativo
+POL-102001,Individual Vida,PAC Bancario,35000,Equipo Retención B
+POL-102002,Pyme Colectivo,Débito Automático (PAT),115000,Equipo Retención B
+POL-102003,Individual Vida,Débito Automático (PAT),115000,Equipo Retención B
+POL-102004,Individual Vida,PAC Bancario,52000,Equipo Retención A
+POL-102005,APV / Previsional,Débito Automático (PAT),52000,Canal Corporativo
+POL-102006,Salud Complementario,Transferencia / Webpay,78000,Equipo Retención A
+POL-102007,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención A
+POL-102008,Individual Vida,PAC Bancario,35000,Cartera Digital
+POL-102009,Salud Complementario,Descuento por Planilla,35000,Equipo Retención B
+POL-102010,Individual Vida,Débito Automático (PAT),52000,Equipo Retención B
+POL-102011,Individual Vida,PAC Bancario,115000,Equipo Retención A
+POL-102012,Pyme Colectivo,Débito Automático (PAT),52000,Cartera Digital
+POL-102013,Individual Vida,PAC Bancario,35000,Cartera Digital
+POL-102014,Salud Complementario,PAC Bancario,78000,Cartera Digital
+POL-102015,Salud Complementario,Débito Automático (PAT),185000,Canal Corporativo
+POL-102016,Individual Vida,PAC Bancario,35000,Equipo Retención A
+POL-102017,APV / Previsional,Transferencia / Webpay,35000,Canal Corporativo
+POL-102018,Individual Vida,Débito Automático (PAT),52000,Cartera Digital
+POL-102019,Salud Complementario,Débito Automático (PAT),115000,Cartera Digital
+POL-102020,Pyme Colectivo,Transferencia / Webpay,78000,Cartera Digital
+POL-102021,Salud Complementario,PAC Bancario,115000,Equipo Retención B
+POL-102022,Pyme Colectivo,Transferencia / Webpay,290000,Equipo Retención A
+POL-102023,Individual Vida,PAC Bancario,115000,Equipo Retención B
+POL-102024,Salud Complementario,Transferencia / Webpay,78000,Canal Corporativo
+POL-102025,Individual Vida,Débito Automático (PAT),52000,Equipo Retención B
+POL-102026,APV / Previsional,Transferencia / Webpay,35000,Equipo Retención A
+POL-102027,Pyme Colectivo,Descuento por Planilla,290000,Equipo Retención B
+POL-102028,Individual Vida,PAC Bancario,52000,Cartera Digital
+POL-102029,Salud Complementario,Débito Automático (PAT),35000,Canal Corporativo
+POL-102030,Individual Vida,Débito Automático (PAT),78000,Canal Corporativo
+POL-102031,Salud Complementario,Débito Automático (PAT),52000,Cartera Digital
+POL-102032,Salud Complementario,Débito Automático (PAT),78000,Cartera Digital
+POL-102033,Pyme Colectivo,Débito Automático (PAT),78000,Cartera Digital
+POL-102034,Salud Complementario,PAC Bancario,52000,Equipo Retención A
+POL-102035,Individual Vida,PAC Bancario,115000,Equipo Retención B
+POL-102036,Individual Vida,Débito Automático (PAT),52000,Canal Corporativo
+POL-102037,Individual Vida,PAC Bancario,52000,Equipo Retención B
+POL-102038,Individual Vida,Débito Automático (PAT),78000,Cartera Digital
+POL-102039,Individual Vida,Débito Automático (PAT),78000,Cartera Digital
+POL-102040,APV / Previsional,Débito Automático (PAT),115000,Equipo Retención B
+POL-102041,Salud Complementario,PAC Bancario,52000,Canal Corporativo
+POL-102042,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención A
+POL-102043,Individual Vida,Débito Automático (PAT),35000,Equipo Retención B
+POL-102044,APV / Previsional,Débito Automático (PAT),185000,Cartera Digital
+POL-102045,APV / Previsional,Transferencia / Webpay,52000,Cartera Digital
+POL-102046,Individual Vida,Débito Automático (PAT),115000,Equipo Retención A
+POL-102047,APV / Previsional,PAC Bancario,35000,Equipo Retención B
+POL-102048,Salud Complementario,PAC Bancario,35000,Equipo Retención A
+POL-102049,Individual Vida,Transferencia / Webpay,52000,Equipo Retención A
+POL-102050,Salud Complementario,Descuento por Planilla,185000,Canal Corporativo
+POL-102051,Salud Complementario,Débito Automático (PAT),78000,Canal Corporativo
+POL-102052,Individual Vida,Débito Automático (PAT),185000,Cartera Digital
+POL-102053,Pyme Colectivo,Transferencia / Webpay,52000,Equipo Retención B
+POL-102054,APV / Previsional,PAC Bancario,52000,Canal Corporativo
+POL-102055,Salud Complementario,PAC Bancario,35000,Cartera Digital
+POL-102056,Salud Complementario,PAC Bancario,115000,Equipo Retención B
+POL-102057,Salud Complementario,PAC Bancario,35000,Cartera Digital
+POL-102058,Salud Complementario,Descuento por Planilla,185000,Canal Corporativo
+POL-102059,Salud Complementario,Descuento por Planilla,185000,Cartera Digital
+POL-102060,Individual Vida,Transferencia / Webpay,185000,Equipo Retención B
+POL-102061,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención B
+POL-102062,APV / Previsional,Transferencia / Webpay,78000,Cartera Digital
+POL-102063,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención B
+POL-102064,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-102065,APV / Previsional,Transferencia / Webpay,78000,Equipo Retención B
+POL-102066,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-102067,Individual Vida,Débito Automático (PAT),52000,Cartera Digital
+POL-102068,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-102069,Individual Vida,Transferencia / Webpay,35000,Equipo Retención A
+POL-102070,APV / Previsional,PAC Bancario,52000,Equipo Retención B
+POL-102071,Salud Complementario,PAC Bancario,52000,Canal Corporativo
+POL-102072,Individual Vida,Débito Automático (PAT),78000,Cartera Digital
+POL-102073,APV / Previsional,Transferencia / Webpay,35000,Equipo Retención A
+POL-102074,APV / Previsional,Transferencia / Webpay,78000,Canal Corporativo
+POL-102075,APV / Previsional,Débito Automático (PAT),35000,Cartera Digital
+POL-102076,Individual Vida,Débito Automático (PAT),78000,Canal Corporativo
+POL-102077,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención A
+POL-102078,Pyme Colectivo,Descuento por Planilla,78000,Canal Corporativo
+POL-102079,APV / Previsional,PAC Bancario,115000,Cartera Digital
+POL-102080,Individual Vida,Descuento por Planilla,52000,Canal Corporativo
+POL-102081,Individual Vida,Débito Automático (PAT),115000,Canal Corporativo
+POL-102082,Salud Complementario,Transferencia / Webpay,52000,Cartera Digital
+POL-102083,Pyme Colectivo,Transferencia / Webpay,52000,Equipo Retención A
+POL-102084,Salud Complementario,PAC Bancario,78000,Equipo Retención A
+POL-102085,Salud Complementario,Descuento por Planilla,35000,Canal Corporativo
+POL-102086,Individual Vida,Débito Automático (PAT),78000,Equipo Retención B
+POL-102087,Salud Complementario,Débito Automático (PAT),78000,Canal Corporativo
+POL-102088,APV / Previsional,PAC Bancario,52000,Equipo Retención B
+POL-102089,Individual Vida,Transferencia / Webpay,35000,Canal Corporativo
+POL-102090,APV / Previsional,PAC Bancario,35000,Equipo Retención A
+POL-102091,Pyme Colectivo,Débito Automático (PAT),185000,Canal Corporativo
+POL-102092,Individual Vida,PAC Bancario,78000,Canal Corporativo
+POL-102093,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención B
+POL-102094,Individual Vida,Débito Automático (PAT),52000,Equipo Retención A
+POL-102095,APV / Previsional,PAC Bancario,78000,Equipo Retención B
+POL-102096,Salud Complementario,Transferencia / Webpay,115000,Canal Corporativo
+POL-102097,Salud Complementario,Débito Automático (PAT),35000,Cartera Digital
+POL-102098,APV / Previsional,Débito Automático (PAT),35000,Canal Corporativo
+POL-102099,Individual Vida,Débito Automático (PAT),185000,Canal Corporativo
+POL-102100,Pyme Colectivo,Débito Automático (PAT),35000,Equipo Retención B
+POL-102101,Salud Complementario,Transferencia / Webpay,35000,Cartera Digital
+POL-102102,Individual Vida,Descuento por Planilla,290000,Cartera Digital
+POL-102103,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención B
+POL-102104,APV / Previsional,Transferencia / Webpay,52000,Equipo Retención A
+POL-102105,Individual Vida,Transferencia / Webpay,35000,Cartera Digital
+POL-102106,APV / Previsional,Transferencia / Webpay,35000,Cartera Digital
+POL-102107,Pyme Colectivo,Débito Automático (PAT),35000,Equipo Retención B
+POL-102108,Individual Vida,Descuento por Planilla,185000,Equipo Retención A
+POL-102109,Pyme Colectivo,Débito Automático (PAT),52000,Equipo Retención A
+POL-102110,Individual Vida,Débito Automático (PAT),115000,Canal Corporativo
+POL-102111,Individual Vida,Débito Automático (PAT),185000,Canal Corporativo
+POL-102112,Individual Vida,PAC Bancario,52000,Equipo Retención B
+POL-102113,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención A
+POL-102114,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención B
+POL-102115,Individual Vida,Débito Automático (PAT),185000,Canal Corporativo
+POL-102116,Salud Complementario,Transferencia / Webpay,115000,Equipo Retención B
+POL-102117,Salud Complementario,Transferencia / Webpay,35000,Equipo Retención B
+POL-102118,Individual Vida,Débito Automático (PAT),78000,Cartera Digital
+POL-102119,APV / Previsional,Transferencia / Webpay,78000,Cartera Digital
+POL-102120,APV / Previsional,Transferencia / Webpay,185000,Cartera Digital
+POL-102121,Salud Complementario,Transferencia / Webpay,35000,Canal Corporativo
+POL-102122,Pyme Colectivo,Débito Automático (PAT),78000,Equipo Retención B
+POL-102123,Salud Complementario,PAC Bancario,185000,Cartera Digital
+POL-102124,Pyme Colectivo,Descuento por Planilla,52000,Cartera Digital
+POL-102125,Salud Complementario,PAC Bancario,52000,Cartera Digital
+POL-102126,Salud Complementario,Débito Automático (PAT),35000,Canal Corporativo
+POL-102127,Individual Vida,PAC Bancario,52000,Canal Corporativo
+POL-102128,APV / Previsional,PAC Bancario,52000,Equipo Retención B
+POL-102129,Salud Complementario,PAC Bancario,185000,Equipo Retención B
+POL-102130,Individual Vida,Débito Automático (PAT),52000,Equipo Retención B
+POL-102131,Individual Vida,Débito Automático (PAT),52000,Cartera Digital
+POL-102132,Salud Complementario,Transferencia / Webpay,78000,Equipo Retención A
+POL-102133,Salud Complementario,Transferencia / Webpay,35000,Canal Corporativo
+POL-102134,APV / Previsional,Débito Automático (PAT),52000,Cartera Digital
+POL-102135,APV / Previsional,Descuento por Planilla,115000,Cartera Digital
+POL-102136,Individual Vida,Débito Automático (PAT),185000,Equipo Retención B
+POL-102137,APV / Previsional,PAC Bancario,78000,Equipo Retención B
+POL-102138,Individual Vida,Transferencia / Webpay,78000,Cartera Digital
+POL-102139,APV / Previsional,Transferencia / Webpay,35000,Canal Corporativo
+POL-102140,APV / Previsional,Descuento por Planilla,185000,Canal Corporativo
+POL-102141,Salud Complementario,Débito Automático (PAT),35000,Cartera Digital
+POL-102142,APV / Previsional,Transferencia / Webpay,115000,Equipo Retención A
+POL-102143,Individual Vida,Débito Automático (PAT),52000,Equipo Retención A
+POL-102144,Salud Complementario,Transferencia / Webpay,185000,Canal Corporativo
+POL-102145,APV / Previsional,Transferencia / Webpay,115000,Equipo Retención B
+POL-102146,Salud Complementario,PAC Bancario,115000,Equipo Retención A
+POL-102147,Individual Vida,Débito Automático (PAT),35000,Equipo Retención A
+POL-102148,Salud Complementario,Transferencia / Webpay,52000,Equipo Retención B
+POL-102149,APV / Previsional,Débito Automático (PAT),78000,Equipo Retención A
+POL-102150,Individual Vida,Débito Automático (PAT),115000,Cartera Digital
+POL-102151,Individual Vida,Transferencia / Webpay,35000,Equipo Retención A
+POL-102152,APV / Previsional,PAC Bancario,290000,Equipo Retención B
+POL-102153,APV / Previsional,Transferencia / Webpay,185000,Cartera Digital
+POL-102154,Individual Vida,Débito Automático (PAT),52000,Equipo Retención A
+POL-102155,Individual Vida,Débito Automático (PAT),115000,Canal Corporativo
+POL-102156,Individual Vida,Transferencia / Webpay,78000,Cartera Digital
+POL-102157,Individual Vida,PAC Bancario,52000,Cartera Digital
+POL-102158,Salud Complementario,Débito Automático (PAT),52000,Canal Corporativo
+POL-102159,APV / Previsional,Transferencia / Webpay,78000,Canal Corporativo
+POL-102160,Salud Complementario,PAC Bancario,115000,Equipo Retención A
+POL-102161,Salud Complementario,PAC Bancario,52000,Equipo Retención A
+POL-102162,Individual Vida,PAC Bancario,78000,Equipo Retención B
+POL-102163,APV / Previsional,Transferencia / Webpay,78000,Equipo Retención B
+POL-102164,Salud Complementario,Transferencia / Webpay,115000,Cartera Digital
+POL-102165,Pyme Colectivo,Transferencia / Webpay,35000,Canal Corporativo
+POL-102166,Salud Complementario,Débito Automático (PAT),185000,Canal Corporativo
+POL-102167,Individual Vida,Transferencia / Webpay,52000,Equipo Retención B
+POL-102168,Salud Complementario,PAC Bancario,52000,Cartera Digital
+POL-102169,Individual Vida,PAC Bancario,35000,Cartera Digital
+POL-102170,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-102171,Individual Vida,Transferencia / Webpay,185000,Equipo Retención B
+POL-102172,Individual Vida,Transferencia / Webpay,52000,Equipo Retención B
+POL-102173,APV / Previsional,Débito Automático (PAT),115000,Equipo Retención A
+POL-102174,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-102175,APV / Previsional,Transferencia / Webpay,52000,Cartera Digital
+POL-102176,Individual Vida,Débito Automático (PAT),290000,Cartera Digital
+POL-102177,Salud Complementario,Descuento por Planilla,115000,Equipo Retención B
+POL-102178,Salud Complementario,PAC Bancario,35000,Equipo Retención B
+POL-102179,Salud Complementario,PAC Bancario,78000,Equipo Retención B
+POL-102180,Individual Vida,Débito Automático (PAT),35000,Equipo Retención B
+POL-102181,Individual Vida,Débito Automático (PAT),52000,Canal Corporativo
+POL-102182,Individual Vida,Descuento por Planilla,115000,Equipo Retención B
+POL-102183,Individual Vida,Débito Automático (PAT),115000,Equipo Retención A
+POL-102184,Salud Complementario,Transferencia / Webpay,35000,Canal Corporativo
+POL-102185,Pyme Colectivo,Débito Automático (PAT),185000,Canal Corporativo
+POL-102186,APV / Previsional,Débito Automático (PAT),78000,Equipo Retención B
+POL-102187,APV / Previsional,Débito Automático (PAT),52000,Cartera Digital
+POL-102188,APV / Previsional,PAC Bancario,78000,Equipo Retención B
+POL-102189,Salud Complementario,Descuento por Planilla,78000,Cartera Digital
+POL-102190,Individual Vida,Débito Automático (PAT),78000,Equipo Retención B
+POL-102191,Pyme Colectivo,Débito Automático (PAT),52000,Equipo Retención B
+POL-102192,Salud Complementario,Débito Automático (PAT),78000,Cartera Digital
+POL-102193,Salud Complementario,PAC Bancario,35000,Cartera Digital
+POL-102194,Individual Vida,Débito Automático (PAT),115000,Cartera Digital
+POL-102195,Salud Complementario,Transferencia / Webpay,78000,Cartera Digital
+POL-102196,Salud Complementario,PAC Bancario,35000,Equipo Retención A
+POL-102197,APV / Previsional,PAC Bancario,115000,Cartera Digital
+POL-102198,Salud Complementario,Débito Automático (PAT),185000,Equipo Retención B
+POL-102199,Individual Vida,Descuento por Planilla,185000,Equipo Retención B
+POL-102200,Pyme Colectivo,Débito Automático (PAT),52000,Equipo Retención A
+POL-102201,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-102202,Salud Complementario,PAC Bancario,78000,Equipo Retención B
+POL-102203,Individual Vida,PAC Bancario,35000,Equipo Retención A
+POL-102204,APV / Previsional,Débito Automático (PAT),185000,Equipo Retención B
+POL-102205,Pyme Colectivo,Débito Automático (PAT),35000,Equipo Retención A
+POL-102206,Individual Vida,Transferencia / Webpay,52000,Equipo Retención A
+POL-102207,APV / Previsional,Débito Automático (PAT),52000,Canal Corporativo
+POL-102208,Individual Vida,Transferencia / Webpay,52000,Canal Corporativo
+POL-102209,Pyme Colectivo,PAC Bancario,115000,Cartera Digital
+POL-102210,APV / Previsional,Débito Automático (PAT),52000,Canal Corporativo
+POL-102211,APV / Previsional,PAC Bancario,35000,Equipo Retención A
+POL-102212,Individual Vida,Débito Automático (PAT),52000,Equipo Retención B
+POL-102213,Pyme Colectivo,Transferencia / Webpay,78000,Equipo Retención B
+POL-102214,APV / Previsional,PAC Bancario,35000,Cartera Digital
+POL-102215,Individual Vida,Débito Automático (PAT),78000,Canal Corporativo
+POL-102216,APV / Previsional,PAC Bancario,78000,Cartera Digital
+POL-102217,Individual Vida,Descuento por Planilla,115000,Equipo Retención A
+POL-102218,APV / Previsional,Débito Automático (PAT),185000,Canal Corporativo
+POL-102219,Individual Vida,Descuento por Planilla,185000,Cartera Digital
+POL-102220,APV / Previsional,Débito Automático (PAT),185000,Equipo Retención B
+POL-102221,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención B
+POL-102222,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-102223,Individual Vida,Débito Automático (PAT),52000,Cartera Digital
+POL-102224,Individual Vida,Débito Automático (PAT),185000,Cartera Digital
+POL-102225,Salud Complementario,Débito Automático (PAT),290000,Equipo Retención A
+POL-102226,Individual Vida,Descuento por Planilla,185000,Equipo Retención A
+POL-102227,Salud Complementario,Transferencia / Webpay,35000,Equipo Retención B
+POL-102228,Individual Vida,Transferencia / Webpay,185000,Equipo Retención A
+POL-102229,Individual Vida,Débito Automático (PAT),52000,Equipo Retención A
+POL-102230,APV / Previsional,Débito Automático (PAT),35000,Canal Corporativo
+POL-102231,Individual Vida,Débito Automático (PAT),52000,Equipo Retención A
+POL-102232,Pyme Colectivo,Transferencia / Webpay,35000,Canal Corporativo
+POL-102233,APV / Previsional,Descuento por Planilla,78000,Equipo Retención A
+POL-102234,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-102235,Salud Complementario,Débito Automático (PAT),52000,Cartera Digital
+POL-102236,APV / Previsional,PAC Bancario,78000,Equipo Retención B
+POL-102237,Individual Vida,Débito Automático (PAT),185000,Equipo Retención A
+POL-102238,Individual Vida,Débito Automático (PAT),78000,Cartera Digital
+POL-102239,Individual Vida,PAC Bancario,52000,Cartera Digital
+POL-102240,APV / Previsional,Transferencia / Webpay,115000,Cartera Digital
+POL-102241,Individual Vida,Débito Automático (PAT),185000,Canal Corporativo
+POL-102242,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención B
+POL-102243,Pyme Colectivo,Descuento por Planilla,78000,Canal Corporativo
+POL-102244,APV / Previsional,Débito Automático (PAT),52000,Cartera Digital
+POL-102245,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención B
+POL-102246,Individual Vida,Débito Automático (PAT),78000,Equipo Retención B
+POL-102247,APV / Previsional,Débito Automático (PAT),185000,Equipo Retención A
+POL-102248,Salud Complementario,Débito Automático (PAT),35000,Canal Corporativo
+POL-102249,Individual Vida,Transferencia / Webpay,115000,Canal Corporativo
+POL-102250,Individual Vida,Débito Automático (PAT),185000,Equipo Retención A
+POL-102251,Pyme Colectivo,Débito Automático (PAT),185000,Canal Corporativo
+POL-102252,Salud Complementario,PAC Bancario,52000,Cartera Digital
+POL-102253,APV / Previsional,PAC Bancario,185000,Cartera Digital
+POL-102254,APV / Previsional,Transferencia / Webpay,52000,Canal Corporativo
+POL-102255,Salud Complementario,Transferencia / Webpay,78000,Equipo Retención A
+POL-102256,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención B
+POL-102257,Salud Complementario,Transferencia / Webpay,35000,Canal Corporativo
+POL-102258,Individual Vida,PAC Bancario,115000,Equipo Retención B
+POL-102259,Salud Complementario,Descuento por Planilla,52000,Equipo Retención A
+POL-102260,APV / Previsional,PAC Bancario,52000,Equipo Retención B
+POL-102261,Salud Complementario,Descuento por Planilla,35000,Equipo Retención A
+POL-102262,APV / Previsional,Transferencia / Webpay,78000,Equipo Retención A
+POL-102263,Salud Complementario,Débito Automático (PAT),35000,Cartera Digital
+POL-102264,Salud Complementario,PAC Bancario,115000,Cartera Digital
+POL-102265,Salud Complementario,Descuento por Planilla,35000,Equipo Retención A
+POL-102266,Salud Complementario,Transferencia / Webpay,35000,Canal Corporativo
+POL-102267,APV / Previsional,Débito Automático (PAT),52000,Cartera Digital
+POL-102268,Individual Vida,Transferencia / Webpay,52000,Equipo Retención A
+POL-102269,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-102270,Individual Vida,Débito Automático (PAT),52000,Equipo Retención B
+POL-102271,Individual Vida,Débito Automático (PAT),290000,Canal Corporativo
+POL-102272,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención B
+POL-102273,Salud Complementario,Transferencia / Webpay,35000,Equipo Retención B
+POL-102274,Pyme Colectivo,Débito Automático (PAT),52000,Equipo Retención A
+POL-102275,Salud Complementario,Transferencia / Webpay,185000,Equipo Retención B
+POL-102276,APV / Previsional,Débito Automático (PAT),52000,Equipo Retención B
+POL-102277,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención B
+POL-102278,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención B
+POL-102279,Individual Vida,Débito Automático (PAT),78000,Equipo Retención A
+POL-102280,Individual Vida,Débito Automático (PAT),78000,Equipo Retención B
+POL-102281,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-102282,Salud Complementario,PAC Bancario,35000,Cartera Digital
+POL-102283,Individual Vida,Débito Automático (PAT),78000,Canal Corporativo
+POL-102284,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-102285,Individual Vida,Débito Automático (PAT),78000,Canal Corporativo
+POL-102286,Pyme Colectivo,Transferencia / Webpay,78000,Cartera Digital
+POL-102287,Individual Vida,Descuento por Planilla,52000,Cartera Digital
+POL-102288,Salud Complementario,PAC Bancario,185000,Cartera Digital
+POL-102289,Individual Vida,Débito Automático (PAT),115000,Cartera Digital
+POL-102290,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención A
+POL-102291,Individual Vida,Descuento por Planilla,35000,Canal Corporativo
+POL-102292,Individual Vida,Débito Automático (PAT),35000,Cartera Digital
+POL-102293,Salud Complementario,Débito Automático (PAT),52000,Canal Corporativo
+POL-102294,Individual Vida,Débito Automático (PAT),35000,Equipo Retención B
+POL-102295,Individual Vida,Débito Automático (PAT),290000,Cartera Digital
+POL-102296,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-102297,Individual Vida,Transferencia / Webpay,52000,Equipo Retención A
+POL-102298,Individual Vida,Débito Automático (PAT),52000,Canal Corporativo
+POL-102299,Individual Vida,PAC Bancario,78000,Cartera Digital
+POL-102300,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención B
+POL-102301,Salud Complementario,Débito Automático (PAT),52000,Canal Corporativo
+POL-102302,Salud Complementario,Descuento por Planilla,52000,Equipo Retención B
+POL-102303,Individual Vida,Débito Automático (PAT),185000,Equipo Retención A
+POL-102304,Pyme Colectivo,Transferencia / Webpay,35000,Canal Corporativo
+POL-102305,Individual Vida,PAC Bancario,185000,Canal Corporativo
+POL-102306,Individual Vida,Débito Automático (PAT),115000,Equipo Retención A
+POL-102307,Salud Complementario,Descuento por Planilla,52000,Equipo Retención A
+POL-102308,Individual Vida,Débito Automático (PAT),115000,Equipo Retención A
+POL-102309,Individual Vida,Transferencia / Webpay,35000,Cartera Digital
+POL-102310,Salud Complementario,Débito Automático (PAT),290000,Cartera Digital
+POL-102311,APV / Previsional,Transferencia / Webpay,78000,Canal Corporativo
+POL-102312,Salud Complementario,Débito Automático (PAT),52000,Canal Corporativo
+POL-102313,APV / Previsional,PAC Bancario,52000,Canal Corporativo
+POL-102314,Pyme Colectivo,Transferencia / Webpay,35000,Equipo Retención B
+POL-102315,Individual Vida,Descuento por Planilla,290000,Equipo Retención A
+POL-102316,Individual Vida,Descuento por Planilla,35000,Canal Corporativo
+POL-102317,Individual Vida,Transferencia / Webpay,78000,Equipo Retención A
+POL-102318,Salud Complementario,Transferencia / Webpay,52000,Cartera Digital
+POL-102319,Salud Complementario,Débito Automático (PAT),185000,Equipo Retención A
+POL-102320,Pyme Colectivo,Débito Automático (PAT),35000,Equipo Retención B
+POL-102321,APV / Previsional,Débito Automático (PAT),78000,Equipo Retención B
+POL-102322,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención A
+POL-102323,Individual Vida,Débito Automático (PAT),115000,Equipo Retención B
+POL-102324,APV / Previsional,PAC Bancario,35000,Equipo Retención B
+POL-102325,Pyme Colectivo,Débito Automático (PAT),35000,Cartera Digital
+POL-102326,APV / Previsional,PAC Bancario,35000,Canal Corporativo
+POL-102327,Individual Vida,Débito Automático (PAT),115000,Equipo Retención B
+POL-102328,Salud Complementario,Débito Automático (PAT),35000,Canal Corporativo
+POL-102329,Individual Vida,PAC Bancario,78000,Equipo Retención A
+POL-102330,Individual Vida,Transferencia / Webpay,35000,Equipo Retención A
+POL-102331,Individual Vida,Transferencia / Webpay,185000,Equipo Retención B
+POL-102332,Salud Complementario,PAC Bancario,185000,Equipo Retención A
+POL-102333,Salud Complementario,Débito Automático (PAT),78000,Cartera Digital
+POL-102334,Individual Vida,PAC Bancario,52000,Equipo Retención B
+POL-102335,Individual Vida,Débito Automático (PAT),35000,Equipo Retención B
+POL-102336,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención B
+POL-102337,Individual Vida,Débito Automático (PAT),52000,Equipo Retención A
+POL-102338,Individual Vida,Débito Automático (PAT),78000,Equipo Retención A
+POL-102339,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención B
+POL-102340,APV / Previsional,Descuento por Planilla,185000,Canal Corporativo
+POL-102341,Individual Vida,Descuento por Planilla,52000,Equipo Retención A
+POL-102342,Individual Vida,Débito Automático (PAT),78000,Equipo Retención A
+POL-102343,Individual Vida,Débito Automático (PAT),52000,Equipo Retención B
+POL-102344,Pyme Colectivo,Débito Automático (PAT),78000,Canal Corporativo
+POL-102345,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-102346,Salud Complementario,Descuento por Planilla,52000,Equipo Retención A
+POL-102347,Individual Vida,Débito Automático (PAT),52000,Equipo Retención B
+POL-102348,Salud Complementario,Transferencia / Webpay,115000,Equipo Retención B
+POL-102349,Individual Vida,Débito Automático (PAT),185000,Equipo Retención B
+POL-102350,Salud Complementario,Descuento por Planilla,52000,Canal Corporativo
+POL-102351,Pyme Colectivo,Débito Automático (PAT),35000,Equipo Retención B
+POL-102352,Salud Complementario,Transferencia / Webpay,52000,Equipo Retención A
+POL-102353,APV / Previsional,Débito Automático (PAT),78000,Equipo Retención B
+POL-102354,APV / Previsional,PAC Bancario,35000,Canal Corporativo
+POL-102355,Individual Vida,Débito Automático (PAT),115000,Cartera Digital
+POL-102356,Pyme Colectivo,Débito Automático (PAT),290000,Canal Corporativo
+POL-102357,Individual Vida,Descuento por Planilla,185000,Equipo Retención B
+POL-102358,Salud Complementario,Descuento por Planilla,35000,Cartera Digital
+POL-102359,Individual Vida,Transferencia / Webpay,185000,Equipo Retención B
+POL-102360,Individual Vida,PAC Bancario,115000,Canal Corporativo
+POL-102361,Salud Complementario,Transferencia / Webpay,52000,Cartera Digital
+POL-102362,Individual Vida,Débito Automático (PAT),78000,Cartera Digital
+POL-102363,Salud Complementario,Débito Automático (PAT),115000,Equipo Retención B
+POL-102364,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-102365,Individual Vida,PAC Bancario,52000,Canal Corporativo
+POL-102366,Individual Vida,Débito Automático (PAT),52000,Equipo Retención B
+POL-102367,Salud Complementario,Débito Automático (PAT),78000,Cartera Digital
+POL-102368,Individual Vida,PAC Bancario,35000,Equipo Retención A
+POL-102369,APV / Previsional,Transferencia / Webpay,185000,Equipo Retención A
+POL-102370,Salud Complementario,Débito Automático (PAT),78000,Canal Corporativo
+POL-102371,APV / Previsional,Débito Automático (PAT),78000,Equipo Retención B
+POL-102372,Salud Complementario,Débito Automático (PAT),35000,Canal Corporativo
+POL-102373,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención A
+POL-102374,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención A
+POL-102375,Individual Vida,PAC Bancario,35000,Equipo Retención B
+POL-102376,Individual Vida,PAC Bancario,78000,Cartera Digital
+POL-102377,APV / Previsional,PAC Bancario,52000,Equipo Retención B
+POL-102378,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención A
+POL-102379,APV / Previsional,Transferencia / Webpay,35000,Cartera Digital
+POL-102380,APV / Previsional,Débito Automático (PAT),52000,Canal Corporativo
+POL-102381,APV / Previsional,PAC Bancario,35000,Equipo Retención A
+POL-102382,Pyme Colectivo,Transferencia / Webpay,290000,Canal Corporativo
+POL-102383,Salud Complementario,Débito Automático (PAT),78000,Cartera Digital
+POL-102384,Individual Vida,Débito Automático (PAT),78000,Canal Corporativo
+POL-102385,Salud Complementario,Transferencia / Webpay,52000,Equipo Retención A
+POL-102386,Individual Vida,Débito Automático (PAT),35000,Equipo Retención B
+POL-102387,Salud Complementario,PAC Bancario,290000,Canal Corporativo
+POL-102388,APV / Previsional,Débito Automático (PAT),52000,Equipo Retención A
+POL-102389,Salud Complementario,PAC Bancario,52000,Equipo Retención A
+POL-102390,Individual Vida,Débito Automático (PAT),78000,Cartera Digital
+POL-102391,Individual Vida,Débito Automático (PAT),35000,Equipo Retención A
+POL-102392,Salud Complementario,PAC Bancario,115000,Equipo Retención B
+POL-102393,Individual Vida,Débito Automático (PAT),78000,Equipo Retención B
+POL-102394,APV / Previsional,Débito Automático (PAT),52000,Canal Corporativo
+POL-102395,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-102396,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-102397,Individual Vida,Débito Automático (PAT),185000,Canal Corporativo
+POL-102398,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención B
+POL-102399,Salud Complementario,Descuento por Planilla,35000,Cartera Digital
+POL-102400,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-102401,Individual Vida,PAC Bancario,78000,Cartera Digital
+POL-102402,Salud Complementario,Débito Automático (PAT),78000,Equipo Retención A
+POL-102403,Individual Vida,Débito Automático (PAT),52000,Equipo Retención A
+POL-102404,Salud Complementario,Descuento por Planilla,52000,Canal Corporativo
+POL-102405,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención A
+POL-102406,Individual Vida,Descuento por Planilla,78000,Cartera Digital
+POL-102407,Individual Vida,Débito Automático (PAT),290000,Cartera Digital
+POL-102408,Pyme Colectivo,Transferencia / Webpay,35000,Equipo Retención A
+POL-102409,Salud Complementario,PAC Bancario,78000,Canal Corporativo
+POL-102410,Salud Complementario,Transferencia / Webpay,52000,Cartera Digital
+POL-102411,Individual Vida,PAC Bancario,52000,Cartera Digital
+POL-102412,Salud Complementario,PAC Bancario,52000,Equipo Retención B
+POL-102413,Individual Vida,Débito Automático (PAT),115000,Canal Corporativo
+POL-102414,Salud Complementario,Débito Automático (PAT),52000,Equipo Retención B
+POL-102415,Pyme Colectivo,Descuento por Planilla,78000,Equipo Retención A
+POL-102416,Individual Vida,Débito Automático (PAT),52000,Equipo Retención A
+POL-102417,Individual Vida,Débito Automático (PAT),35000,Equipo Retención B
+POL-102418,Individual Vida,Transferencia / Webpay,35000,Canal Corporativo
+POL-102419,Individual Vida,Débito Automático (PAT),115000,Cartera Digital
+POL-102420,Individual Vida,Descuento por Planilla,35000,Equipo Retención A
+POL-102421,Individual Vida,Transferencia / Webpay,78000,Canal Corporativo
+POL-102422,APV / Previsional,PAC Bancario,52000,Canal Corporativo
+POL-102423,Salud Complementario,Transferencia / Webpay,52000,Equipo Retención A
+POL-102424,Individual Vida,Débito Automático (PAT),52000,Equipo Retención A
+POL-102425,Pyme Colectivo,Débito Automático (PAT),52000,Canal Corporativo
+POL-102426,Individual Vida,PAC Bancario,35000,Cartera Digital
+POL-102427,Pyme Colectivo,Débito Automático (PAT),52000,Equipo Retención B
+POL-102428,Individual Vida,Transferencia / Webpay,78000,Equipo Retención A
+POL-102429,APV / Previsional,Descuento por Planilla,78000,Equipo Retención B
+POL-102430,Salud Complementario,Débito Automático (PAT),52000,Canal Corporativo
+POL-102431,APV / Previsional,Débito Automático (PAT),52000,Equipo Retención B
+POL-102432,Pyme Colectivo,Descuento por Planilla,35000,Cartera Digital
+POL-102433,Individual Vida,Débito Automático (PAT),35000,Canal Corporativo
+POL-102434,Pyme Colectivo,PAC Bancario,35000,Cartera Digital
+POL-102435,Individual Vida,Débito Automático (PAT),185000,Canal Corporativo
+POL-102436,Individual Vida,Descuento por Planilla,35000,Cartera Digital
+POL-102437,Individual Vida,PAC Bancario,35000,Canal Corporativo
+POL-102438,Salud Complementario,Transferencia / Webpay,52000,Cartera Digital
+POL-102439,Individual Vida,Transferencia / Webpay,35000,Canal Corporativo
+POL-102440,Salud Complementario,Débito Automático (PAT),78000,Cartera Digital
+POL-102441,Salud Complementario,Débito Automático (PAT),35000,Canal Corporativo
+POL-102442,APV / Previsional,Transferencia / Webpay,35000,Cartera Digital
+POL-102443,APV / Previsional,Débito Automático (PAT),78000,Equipo Retención A
+POL-102444,Salud Complementario,Transferencia / Webpay,52000,Equipo Retención B
+POL-102445,Individual Vida,Descuento por Planilla,115000,Canal Corporativo
+POL-102446,Individual Vida,PAC Bancario,78000,Cartera Digital
+POL-102447,Individual Vida,Transferencia / Webpay,52000,Equipo Retención A
+POL-102448,Individual Vida,Transferencia / Webpay,78000,Canal Corporativo
+POL-102449,Individual Vida,Transferencia / Webpay,35000,Canal Corporativo
+POL-102450,Individual Vida,Débito Automático (PAT),78000,Canal Corporativo
+POL-102451,Pyme Colectivo,Débito Automático (PAT),52000,Equipo Retención B
+POL-102452,Salud Complementario,Débito Automático (PAT),52000,Cartera Digital
+POL-102453,Individual Vida,PAC Bancario,78000,Cartera Digital
+POL-102454,Salud Complementario,PAC Bancario,185000,Canal Corporativo
+POL-102455,Individual Vida,Transferencia / Webpay,290000,Canal Corporativo
+POL-102456,Salud Complementario,Débito Automático (PAT),78000,Canal Corporativo
+POL-102457,Salud Complementario,PAC Bancario,52000,Equipo Retención A
+POL-102458,Salud Complementario,Débito Automático (PAT),35000,Canal Corporativo
+POL-102459,Salud Complementario,Transferencia / Webpay,52000,Equipo Retención B
+POL-102460,Pyme Colectivo,PAC Bancario,52000,Cartera Digital
+POL-102461,APV / Previsional,Débito Automático (PAT),52000,Equipo Retención B
+POL-102462,Salud Complementario,Débito Automático (PAT),185000,Canal Corporativo
+POL-102463,Salud Complementario,Transferencia / Webpay,52000,Equipo Retención A
+POL-102464,Salud Complementario,PAC Bancario,52000,Canal Corporativo
+POL-102465,Individual Vida,Débito Automático (PAT),52000,Canal Corporativo
+POL-102466,Individual Vida,Descuento por Planilla,115000,Canal Corporativo
+POL-102467,Individual Vida,Transferencia / Webpay,78000,Canal Corporativo
+POL-102468,Salud Complementario,Descuento por Planilla,78000,Canal Corporativo
+POL-102469,Salud Complementario,Débito Automático (PAT),52000,Cartera Digital
+POL-102470,Individual Vida,PAC Bancario,115000,Equipo Retención B
+POL-102471,Pyme Colectivo,Transferencia / Webpay,35000,Equipo Retención A
+POL-102472,Pyme Colectivo,PAC Bancario,185000,Canal Corporativo
+POL-102473,APV / Previsional,Transferencia / Webpay,78000,Equipo Retención A
+POL-102474,Salud Complementario,Débito Automático (PAT),52000,Cartera Digital
+POL-102475,APV / Previsional,Débito Automático (PAT),52000,Equipo Retención B
+POL-102476,Individual Vida,Débito Automático (PAT),78000,Canal Corporativo
+POL-102477,APV / Previsional,Débito Automático (PAT),35000,Cartera Digital
+POL-102478,Individual Vida,Débito Automático (PAT),185000,Cartera Digital
+POL-102479,APV / Previsional,Débito Automático (PAT),52000,Equipo Retención B
+POL-102480,Individual Vida,Descuento por Planilla,52000,Canal Corporativo
+POL-102481,APV / Previsional,Débito Automático (PAT),35000,Equipo Retención B
+POL-102482,Pyme Colectivo,PAC Bancario,52000,Equipo Retención B
+POL-102483,Individual Vida,Transferencia / Webpay,52000,Equipo Retención A
+POL-102484,Salud Complementario,PAC Bancario,52000,Equipo Retención A
+POL-102485,Pyme Colectivo,Débito Automático (PAT),78000,Equipo Retención B
+POL-102486,Salud Complementario,Transferencia / Webpay,52000,Equipo Retención A
+POL-102487,APV / Previsional,PAC Bancario,290000,Cartera Digital
+POL-102488,Salud Complementario,Transferencia / Webpay,78000,Equipo Retención B
+POL-102489,Individual Vida,Transferencia / Webpay,115000,Canal Corporativo
+POL-102490,Individual Vida,Descuento por Planilla,35000,Canal Corporativo
+POL-102491,Individual Vida,PAC Bancario,52000,Cartera Digital
+POL-102492,APV / Previsional,Débito Automático (PAT),52000,Canal Corporativo
+POL-102493,Individual Vida,PAC Bancario,78000,Canal Corporativo
+POL-102494,Salud Complementario,Débito Automático (PAT),185000,Equipo Retención B
+POL-102495,Salud Complementario,Transferencia / Webpay,35000,Cartera Digital
+POL-102496,Salud Complementario,Débito Automático (PAT),35000,Equipo Retención B
+POL-102497,APV / Previsional,Débito Automático (PAT),185000,Cartera Digital
+POL-102498,Pyme Colectivo,Transferencia / Webpay,35000,Equipo Retención B
+POL-102499,Salud Complementario,PAC Bancario,78000,Equipo Retención B
